@@ -1,0 +1,37 @@
+# robots.txt for https://newrivergenealogy.org/
+#
+# This is a static HTML site. The default rule allows all well-behaved
+# crawlers, including Googlebot, Bingbot, Applebot, and AI search/citation
+# bots (OAI-SearchBot, ChatGPT-User, GPTBot, PerplexityBot, ClaudeBot).
+# Those bots are not listed separately because they already inherit Allow.
+#
+# /searchapi is the site-search API, not a content section. Disallow it so
+# crawlers do not hammer search queries. Google and Bing ignore Crawl-delay;
+# a delay is set only for aggressive SEO/backlink crawlers that honor it.
+
+User-agent: *
+Allow: /
+Disallow: /searchapi
+
+Sitemap: https://newrivergenealogy.org/sitemap.xml
+
+# Aggressive SEO crawlers: same allow/disallow, but slower.
+User-agent: AhrefsBot
+Allow: /
+Disallow: /searchapi
+Crawl-delay: 10
+
+User-agent: SemrushBot
+Allow: /
+Disallow: /searchapi
+Crawl-delay: 10
+
+User-agent: MJ12bot
+Allow: /
+Disallow: /searchapi
+Crawl-delay: 10
+
+User-agent: DotBot
+Allow: /
+Disallow: /searchapi
+Crawl-delay: 10

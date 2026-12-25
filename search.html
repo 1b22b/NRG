@@ -1,0 +1,124 @@
+<html>
+<head>
+	<title>Search Results</title>
+	<link href="css.css" rel="stylesheet">
+	<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+	<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+	<link rel="icon" type="image/x-icon" href="images/favicon.ico">
+	<link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+	<link rel="manifest" href="site.webmanifest">
+	<script src="darkmode.js"></script>
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VQG4X7P7NB"></script>
+<script>
+	window.dataLayer = window.dataLayer || [];
+	function gtag(){dataLayer.push(arguments);}
+	gtag('js', new Date());
+
+	gtag('config', 'G-VQG4X7P7NB');
+</script>
+
+</head>
+
+<body>
+<center>
+<table class="page-container" width="90%">
+<tr>
+<td>
+
+<hr>
+
+<center><a href="index.html"><img src="images/nrha.png" width="75%"></a></center>
+
+<hr>
+<hr>
+
+<center><a onclick="history.back()">Back</a></center>
+
+<hr>
+<hr>
+
+ <h1>Search results</h1>
+
+  <form action="/search.html" method="get">
+    <label for="search-query">Search this site</label>
+    <input id="search-query" name="q" type="search" required>
+    <button type="submit">Search</button>
+  </form>
+
+  <p id="search-status" aria-live="polite"></p>
+  <ul id="search-results"></ul>
+
+  <script>
+    const query = new URLSearchParams(window.location.search).get("q")?.trim() || "";
+    const input = document.querySelector("#search-query");
+    const status = document.querySelector("#search-status");
+    const resultsList = document.querySelector("#search-results");
+
+    input.value = query;
+
+    function appendHighlightedText(element, text, query) {
+    	const escapedQuery = query.replace(/[.*+?^${}()[\][\\]/g, "\\$&");
+    	const parts = text.split(new RegExp('(${escaoedQuery})', "gi"));
+    	
+    	for (const part of parts) {
+    		if (part.toLowerCase() === query.toLowerCase()) {
+    			const bold = document.createElement("strong");
+    			bold.textContent = part;
+    			element.append(bold);
+    			} else {
+    			element.append(document.createTextNode(part));
+    		}
+    	
+    	}
+    }
+
+    async function showResults() {
+      if (!query) {
+        status.textContent = "Enter a search term.";
+        return;
+      }
+
+      status.textContent = "Searching...";
+
+      try {
+        const response = await fetch(
+          `/searchapi/api/search?q=${encodeURIComponent(query)}`
+        );
+
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+
+        const data = await response.json();
+        resultsList.replaceChildren();
+
+        if (!data.results.length) {
+          status.textContent = "No matching pages found.";
+          return;
+        }
+
+        status.textContent = `${data.results.length} result(s) for ${query}`;
+
+        for (const result of data.results) {
+          const item = document.createElement("li");
+          const link = document.createElement("a");
+          const excerpt = document.createElement("p");
+
+          link.href = result.url;
+          link.textContent = result.title;
+          appendHighlightedText(excerpt, result.excerpt, query);
+
+          item.append(link, excerpt);
+          resultsList.append(item);
+        }
+      } catch (error) {
+        console.error("Search failed:", error);
+        status.textContent = "Could not search right now. Please try again.";
+      }
+    }
+
+    showResults();
+  </script>
+</body>
+</html>
+

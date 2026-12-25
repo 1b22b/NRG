@@ -1,0 +1,54 @@
+<form id="site-search">
+  <label for="search-query">Search this site</label>
+  <input id="search-query" name="q" type="search" minlength="2" required>
+  <button type="submit">Search</button>
+</form>
+
+<ul id="search-results" aria-live="polite"></ul>
+
+<script>
+  const form = document.querySelector("#site-search");
+  const resultsList = document.querySelector("#search-results");
+
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+
+    const query = form.elements.q.value.trim();
+    resultsList.replaceChildren();
+
+    if (query.length < 2) {
+      resultsList.textContent = "Enter at least two characters.";
+      return;
+    }
+
+    resultsList.textContent = "Searching...";
+
+    try {
+      const response = await fetch(`/api/search?q=${encodeURIComponent(query)}`);
+      if (!response.ok) throw new Error("Search request failed");
+
+      const { results } = await response.json();
+      resultsList.replaceChildren();
+
+      if (results.length === 0) {
+        resultsList.textContent = "No matching pages found.";
+        return;
+      }
+
+      for (const result of results) {
+        const item = document.createElement("li");
+        const link = document.createElement("a");
+        const excerpt = document.createElement("p");
+
+        link.href = result.url;
+        link.textContent = result.title;
+        excerpt.textContent = result.excerpt;
+
+        item.append(link, excerpt);
+        resultsList.append(item);
+      }
+    } catch {
+      resultsList.textContent = "Could not search right now. Please try again.";
+    }
+  });
+</script>

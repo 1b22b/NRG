@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gifts, Photos, Books, and Reports | New River Genealogy</title>
+  <meta name="description" content="Research reports on family history, prepared by Brian Bray of New River Genealogy, and Frontiers of the Lower James River, Part One, available on Amazon.">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="css.css">
+  <script src="darkmode.js"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VQG4X7P7NB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VQG4X7P7NB');
+  </script>
+  <style>
+    /* Page-specific rules for genealogy.html only.
+       Shared typography, colors, width, and header styles come from css.css. */
+    .shop-packages,
+    .product-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.1em;
+      margin: 1em 0 1.2em;
+    }
+    @media (min-width: 700px) {
+      .shop-packages,
+      .product-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (min-width: 1000px) {
+      .product-grid { grid-template-columns: 1fr 1fr 1fr 1fr; }
+    }
+
+    .pkg {
+      box-sizing: border-box;
+      border: 2px solid #222;
+      background: #f7f1e6;
+      padding: 1.1em 1.15em 1.2em;
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+    .pkg-kicker {
+      margin: 0;
+      font-size: 16px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #5a3d1c;
+    }
+    .pkg h3 {
+      text-align: left;
+      margin: 0 0 0.35em;
+    }
+    .product-card h3 {
+      font-size: 20px;
+      text-align: center;
+      margin: 0.4em 0 0.15em;
+    }
+    .pkg .price {
+      font-size: 26px;
+      margin: 0 0 0.4em;
+    }
+    .pkg .price span { font-size: 18px; font-style: italic; }
+    .pkg ul { margin: 0.2em 0 0.4em; padding-left: 1.2em; }
+    .pkg .cta-wrap { margin-top: auto; }
+    .product-card img {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      background: #fff;
+      border: 1px solid #ccc;
+    }
+
+    .shop-btn {
+      display: inline-block;
+      box-sizing: border-box;
+      max-width: 100%;
+      padding: 0.5em 1.15em;
+      font-family: inherit;
+      font-size: 20px;
+      line-height: 1.3;
+      color: #fff !important;
+      background: #2b2b2b;
+      border: 2px solid #2b2b2b;
+      text-decoration: none;
+      text-align: center;
+    }
+    .shop-btn:hover,
+    .shop-btn:focus {
+      background: #8a1f12;
+      border-color: #8a1f12;
+      color: #fff !important;
+      text-decoration: none;
+    }
+    .cta-note {
+      display: block;
+      margin-top: 0.35em;
+      font-size: 16px;
+      line-height: 1.35;
+    }
+
+    .shop-intro, .shop-note, .shop-process {
+      max-width: 42em;
+      margin: 0 auto 1em;
+    }
+    .fine { font-size: 18px; line-height: 1.4; }
+    .unconfirmed { font-style: italic; }
+    .page-byline { font-size: 18px; line-height: 1.4; text-align: center; }
+
+    .shop-steps {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.9em;
+      margin: 0 0 1.6em;
+      padding: 0;
+      list-style: none;
+    }
+    @media (min-width: 800px) {
+      .shop-steps { grid-template-columns: repeat(3, 1fr); }
+    }
+    .shop-steps li {
+      border: 1px solid #444;
+      padding: 0.85em 1em 1em;
+      background: #fbfaf6;
+    }
+    .shop-steps .num {
+      display: block;
+      font-size: 16px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #5a3d1c;
+      margin-bottom: 0.25em;
+    }
+
+    .shop-compare {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: auto;
+      margin: 0 0 1.5em;
+    }
+    .shop-compare table {
+      width: 100%;
+      max-width: 100%;
+      border-collapse: collapse;
+      table-layout: auto;
+      background: transparent;
+      border: 1px solid #888;
+    }
+    .shop-compare th,
+    .shop-compare td {
+      border: 1px solid #888;
+      padding: 0.55em 0.7em;
+      text-align: left;
+      vertical-align: top;
+    }
+    .shop-compare th { background: #f7f1e6; font-weight: normal; }
+    .shop-compare caption {
+      text-align: left;
+      font-size: 18px;
+      margin: 0 0 0.4em;
+      caption-side: bottom;
+    }
+
+    .sample {
+      border: 1px solid #444;
+      background: #fbfaf6;
+      padding: 1em 1.1em 1.15em;
+      margin: 0 0 1.5em;
+    }
+    .sample-frame {
+      position: relative;
+      border: 1px solid #bbb;
+      background: #fff;
+      min-height: 16em;
+      padding: 1.6em 1.2em;
+    }
+    .sample-watermark {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      color: rgba(0,0,0,0.18);
+      pointer-events: none;
+    }
+    .sample-lines { margin: 1em 0 0; padding: 0; list-style: none; }
+    .sample-lines li {
+      height: 0.7em;
+      background: repeating-linear-gradient(to right, #ddd 0 70%, transparent 70% 100%);
+      margin: 0 0 0.55em;
+    }
+
+    .faq details {
+      border-top: 1px solid #888;
+      padding: 0.55em 0;
+    }
+    .faq details:last-child { border-bottom: 1px solid #888; }
+    .faq summary { cursor: pointer; padding: 0.2em 0; }
+    .faq details p, .faq details ul { margin: 0.45em 0 0.6em; max-width: 42em; }
+
+    .book-block {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.2em 1.6em;
+      align-items: start;
+      margin: 0.6em auto 1.2em;
+      max-width: 46em;
+    }
+    @media (min-width: 700px) {
+      .book-block { grid-template-columns: 240px 1fr; }
+    }
+    .book-cover {
+      display: block;
+      width: 100%;
+      max-width: 240px;
+      height: auto;
+      margin: 0 auto;
+      border: 1px solid #888;
+    }
+    .book-meta { margin: 0 0 0.7em; font-size: 20px; }
+    .other-works { margin: 0 auto 1em; padding-left: 1.2em; max-width: 42em; }
+    .page-links { text-align: center; }
+
+    html.dark .pkg { background: #2a241c; border-color: #888; }
+    html.dark .pkg-kicker, html.dark .shop-steps .num { color: #d7b48a; }
+    html.dark .shop-btn { background: #4a1c16; border-color: #c47a70; }
+    html.dark .shop-btn:hover, html.dark .shop-btn:focus { background: #8a1f12; border-color: #ff7b6b; }
+    html.dark .shop-steps li, html.dark .sample { background: #222018; border-color: #777; }
+    html.dark .shop-compare table { border-color: #777; background: transparent; }
+    html.dark .shop-compare th, html.dark .shop-compare td { border-color: #777; }
+    html.dark .shop-compare th { background: #2a241c; }
+    html.dark .sample-frame { background: #1a1a1a; border-color: #666; }
+    html.dark .faq details { border-color: #777; }
+    html.dark .product-card img { border-color: #666; }
+
+    @media (max-width: 699px) {
+      .shop-compare table { border: 0; width: 100%; }
+      .shop-compare thead {
+        position: absolute;
+        width: 1px; height: 1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+      }
+      .shop-compare tr {
+        display: block;
+        margin: 0 0 0.85em;
+        border: 1px solid #888;
+        background: #fbfaf6;
+      }
+      .shop-compare th, .shop-compare td {
+        display: block;
+        width: auto;
+        border: 0;
+        border-bottom: 1px solid #ddd;
+      }
+      .shop-compare th[scope="row"] { background: #f7f1e6; font-size: 18px; }
+      .shop-compare td::before {
+        content: attr(data-label);
+        display: block;
+        font-size: 15px;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        margin-bottom: 0.2em;
+      }
+      html.dark .shop-compare tr { background: #222018; border-color: #777; }
+      html.dark .shop-compare th[scope="row"] { background: #2a241c; }
+      html.dark .shop-compare th, html.dark .shop-compare td { border-color: #555; }
+    }
+    @media (max-width: 600px) {
+      .shop-btn { width: 100%; }
+    }
+
+  </style>
+</head>
+<body>
+<center>
+<table class="page-container" width="90%">
+<tr>
+<td>
+
+<hr>
+
+<center><a href="index.html"><img src="images/nrha.png" width="75%" alt="New River Genealogy"></a></center>
+
+<hr>
+<hr>
+
+<nav class="page-links" aria-label="On this page">
+<a href="#gifts">Gifts</a> -
+<a href="#prints">Photo Prints</a> -
+<a href="#books">Books</a> -
+<a href="#research">Genealogical Services</a> -
+<a href="#faq">FAQs</a>
+</nav>
+
+<hr>
+<hr>
+
+<h1>Gifts, Prints, Books, and Genealogical Reports</h1>
+
+    <section id="gifts" aria-labelledby="gifts-heading">
+      <h2 id="gifts-heading">Nostalgic Mugs &amp; Glasses</h2>
+      <p class="shop-intro"><br></p>
+
+      <div class="product-grid">
+        <article class="pkg product-card" aria-labelledby="mug-dr-newton">
+          <a href="https://newrivergenealogy.printful.me/product/commemorative-mug-just-what-dr-newton-ordered" target="_blank" rel="noopener">
+            <img src="images/printful/mug-dr-newton.png" width="1000" height="1000" alt="Commemorative Mug - Just What Dr. Newton Ordered">
+          </a>
+          <h3 id="mug-dr-newton"><a href="https://newrivergenealogy.printful.me/product/commemorative-mug-just-what-dr-newton-ordered" target="_blank" rel="noopener">Commemorative Mug - Just What Dr. Newton Ordered</a></h3>
+          <p class="price">$8</p>
+          <p class="cta-wrap">
+            <a class="shop-btn" href="https://newrivergenealogy.printful.me/product/commemorative-mug-just-what-dr-newton-ordered" target="_blank" rel="noopener">Order on Printful</a>
+            <span class="cta-note">Opens the Printful store in a new tab. Shipping is added at checkout.</span>
+          </p>
+        </article>
+
+        <article class="pkg product-card" aria-labelledby="glass-dr-newton">
+          <a href="https://newrivergenealogy.printful.me/product/commemorative-glass-just-what-dr-newton-ordered" target="_blank" rel="noopener">
+            <img src="images/printful/glass-dr-newton.png" width="1000" height="1000" alt="Commemorative Glass - Just What Dr. Newton Ordered">
+          </a>
+          <h3 id="glass-dr-newton"><a href="https://newrivergenealogy.printful.me/product/commemorative-glass-just-what-dr-newton-ordered" target="_blank" rel="noopener">Commemorative Glass - Just What Dr. Newton Ordered</a></h3>
+          <p class="price">$11.50</p>
+          <p class="cta-wrap">
+            <a class="shop-btn" href="https://newrivergenealogy.printful.me/product/commemorative-glass-just-what-dr-newton-ordered" target="_blank" rel="noopener">Order on Printful</a>
+            <span class="cta-note">Opens the Printful store in a new tab. Shipping is added at checkout.</span>
+          </p>
+        </article>
+
+        <article class="pkg product-card" aria-labelledby="mug-magic-mart-plaza">
+          <a href="https://newrivergenealogy.printful.me/product/commemorative-mug-magic-mart-plaza" target="_blank" rel="noopener">
+            <img src="images/printful/mug-magic-mart-plaza.png" width="1000" height="1000" alt="Commemorative Mug - Magic Mart Plaza">
+          </a>
+          <h3 id="mug-magic-mart-plaza"><a href="https://newrivergenealogy.printful.me/product/commemorative-mug-magic-mart-plaza" target="_blank" rel="noopener">Commemorative Mug - Magic Mart Plaza</a></h3>
+          <p class="price">$8</p>
+          <p class="cta-wrap">
+            <a class="shop-btn" href="https://newrivergenealogy.printful.me/product/commemorative-mug-magic-mart-plaza" target="_blank" rel="noopener">Order on Printful</a>
+            <span class="cta-note">Opens the Printful store in a new tab. Shipping is added at checkout.</span>
+          </p>
+        </article>
+
+        <article class="pkg product-card" aria-labelledby="glass-magic-mart-plaza">
+          <a href="https://newrivergenealogy.printful.me/product/stemless-wine-glass-6b0e3f0155517" target="_blank" rel="noopener">
+            <img src="images/printful/glass-magic-mart-plaza.png" width="1000" height="1000" alt="Commemorative Glass - Magic Mart Plaza">
+          </a>
+          <h3 id="glass-magic-mart-plaza"><a href="https://newrivergenealogy.printful.me/product/stemless-wine-glass-6b0e3f0155517" target="_blank" rel="noopener">Commemorative Glass - Magic Mart Plaza</a></h3>
+          <p class="price">$11.50</p>
+          <p class="cta-wrap">
+            <a class="shop-btn" href="https://newrivergenealogy.printful.me/product/stemless-wine-glass-6b0e3f0155517" target="_blank" rel="noopener">Order on Printful</a>
+            <span class="cta-note">Opens the Printful store in a new tab. Shipping is added at checkout.</span>
+          </p>
+        </article>
+
+        <article class="pkg product-card" aria-labelledby="mug-coburns-store-narrows">
+          <a href="https://newrivergenealogy.printful.me/product/commemorative-mug-coburns-store-narrows" target="_blank" rel="noopener">
+            <img src="images/printful/mug-coburns-store-narrows.png" width="1000" height="1000" alt="Commemorative Mug - Coburn's Store, Narrows">
+          </a>
+          <h3 id="mug-coburns-store-narrows"><a href="https://newrivergenealogy.printful.me/product/commemorative-mug-coburns-store-narrows" target="_blank" rel="noopener">Commemorative Mug - Coburn's Store, Narrows</a></h3>
+          <p class="price">$8</p>
+          <p class="cta-wrap">
+            <a class="shop-btn" href="https://newrivergenealogy.printful.me/product/commemorative-mug-coburns-store-narrows" target="_blank" rel="noopener">Order on Printful</a>
+            <span class="cta-note">Opens the Printful store in a new tab. Shipping is added at checkout.</span>
+          </p>
+        </article>
+
+        <article class="pkg product-card" aria-labelledby="glass-coburns-store-narrows">
+          <a href="https://newrivergenealogy.printful.me/product/stemless-wine-glass" target="_blank" rel="noopener">
+            <img src="images/printful/glass-coburns-store-narrows.png" width="1000" height="1000" alt="Commemorative Glass - Coburn's Store, Narrows">
+          </a>
+          <h3 id="glass-coburns-store-narrows"><a href="https://newrivergenealogy.printful.me/product/stemless-wine-glass" target="_blank" rel="noopener">Commemorative Glass - Coburn's Store, Narrows</a></h3>
+          <p class="price">$11.50</p>
+          <p class="cta-wrap">
+            <a class="shop-btn" href="https://newrivergenealogy.printful.me/product/stemless-wine-glass" target="_blank" rel="noopener">Order on Printful</a>
+            <span class="cta-note">Opens the Printful store in a new tab. Shipping is added at checkout.</span>
+          </p>
+        </article>
+
+        <article class="pkg product-card" aria-labelledby="glass-jj-grocery">
+          <a href="https://newrivergenealogy.printful.me/product/commemorative-glass-jj-grocery" target="_blank" rel="noopener">
+            <img src="images/printful/glass-jj-grocery.png" width="1000" height="1000" alt="Commemorative Glass - J&amp;J Grocery">
+          </a>
+          <h3 id="glass-jj-grocery"><a href="https://newrivergenealogy.printful.me/product/commemorative-glass-jj-grocery" target="_blank" rel="noopener">Commemorative Glass - J&amp;J Grocery</a></h3>
+          <p class="price">$11.50</p>
+          <p class="cta-wrap">
+            <a class="shop-btn" href="https://newrivergenealogy.printful.me/product/commemorative-glass-jj-grocery" target="_blank" rel="noopener">Order on Printful</a>
+            <span class="cta-note">Opens the Printful store in a new tab. Shipping is added at checkout.</span>
+          </p>
+        </article>
+
+        <article class="pkg product-card" aria-labelledby="glass-pearisburg">
+          <a href="https://newrivergenealogy.printful.me/product/commemorative-glass-pearisburg-virginia" target="_blank" rel="noopener">
+            <img src="images/printful/glass-pearisburg.png" width="1000" height="1000" alt="Commemorative Glass - Pearisburg, Virginia">
+          </a>
+          <h3 id="glass-pearisburg"><a href="https://newrivergenealogy.printful.me/product/commemorative-glass-pearisburg-virginia" target="_blank" rel="noopener">Commemorative Glass - Pearisburg, Virginia</a></h3>
+          <p class="price">$11.50</p>
+          <p class="cta-wrap">
+            <a class="shop-btn" href="https://newrivergenealogy.printful.me/product/commemorative-glass-pearisburg-virginia" target="_blank" rel="noopener">Order on Printful</a>
+            <span class="cta-note">Opens the Printful store in a new tab. Shipping is added at checkout.</span>
+          </p>
+        </article>
+      </div>
+    </section>
+
+    
+    <section id="prints" aria-labelledby="prints-heading">
+    <br>
+    
+      <h2 id="prints-heading">Historic Photo Prints</h2>
+      <p class="shop-intro">Photographs from the New River Valley collection can be ordered as loose prints, a framed print, or a set of notecards.</p>
+      <p class="shop-intro">The 8×10 and 11×14 loose prints are made by White House Custom Colour, a U.S. professional lab, on Hahnemühle Photo Rag, a 100% cotton paper intended for museum-quality black-and-white and sepia work. They are unframed and are drop-shipped to the address given at checkout. The 11×14 framed print and the set of ten 5×7 notecards are giclée on matte paper, fulfilled by Printful. These are gift prints; they are not on the same museum-grade paper as the archival sizes.</p>
+      <p class="shop-intro">If you want a print of a photograph from the collection that is not shown here, <a href="mailto:bbray@newrivergenealogy.org?subject=Historic%20photo%20print">email Brian Bray</a> with the image and the size you want.</p>
+
+      <!--
+        Sample photographs (public domain; placeholders to swap):
+        1. print-sample-01.jpg — Junction of the New and Greenbrier rivers, Hinton, W. Va., Detroit Publishing Co., between 1910 and 1920. Library of Congress, Prints & Photographs Division, Detroit Publishing Company Collection, LC-DIG-det-4a24445, https://www.loc.gov/item/2016800440/. Rights advisory: “No known restrictions on publication.” Photographs in this collection published in the U.S. more than 95 years ago are in the public domain.
+        2. print-sample-02.jpg — Link Farm Covered Bridge over Sinking Creek, Newport, Giles County, Va. Photograph by Jet Lowe for the Historic American Engineering Record (HAER VA-126). Library of Congress, LC control no. va1922, https://www.loc.gov/item/va1922/. Rights advisory: “No known restrictions on images made by the U.S. Government.” This image is a U.S. government work and is in the public domain.
+        3. print-sample-03.jpg — Looking down the New River from a landing, 15 June 1872, from the Jedediah Hotchkiss photograph album. Library of Congress, LC-DIG-ppmsca-10500, https://www.loc.gov/item/2005695747/. Rights advisory: “No known restrictions on publication.” Published in 1872; in the public domain.
+        4. print-sample-04.jpg — New River Bridge at State Route 623, Pembroke, Giles County, Va., aerial view southwest showing Castle Rock. Photograph by William J. Graham for the Historic American Engineering Record (HAER VA-68). Library of Congress, LC control no. va1676, https://www.loc.gov/item/va1676/. Rights advisory: “No known restrictions on images made by the U.S. Government.” This image is a U.S. government work and is in the public domain.
+        To swap: replace the four files in images/ (keep the filenames, or change the src attributes below) and update the figcaptions and this comment.
+      -->
+
+      <div class="shop-packages">
+        <article class="pkg" aria-labelledby="pkg-print-8x10">
+          <p class="pkg-kicker">Museum-grade archival paper</p>
+          <h3 id="pkg-print-8x10">8×10 archival print</h3>
+          <p class="price">$29.95</p>
+          <p>Coming Soon!<br><br>An unframed print on Hahnemühle Photo Rag, a 100% cotton paper, from White House Custom Colour. This is the paper used for the archival sizes, not the matte poster stock used for the gift prints below.</p>
+          <p class="cta-wrap">
+            <!-- Replace PASTE-WHCC-LINK-8X10 with the WHCC Payment Link for the $29.95 8x10 Hahnemühle Photo Rag print. Checkout is Stripe, not Square. -->
+            <a class="shop-btn" href="PASTE-WHCC-LINK-8X10">Acquire Print</a>
+            <span class="cta-note">Opens a WHCC checkout (Stripe) in a new tab. The print is drop-shipped. Shipping is added at checkout.</span>
+          </p>
+        </article>
+
+        <article class="pkg" aria-labelledby="pkg-print-11x14">
+          <p class="pkg-kicker">Museum-grade archival paper</p>
+          <h3 id="pkg-print-11x14">11×14 archival print</h3>
+          <p class="price">$44.95</p>
+          <p>Coming Soon!<br><br>The larger unframed size, on the same Hahnemühle Photo Rag paper, also printed and drop-shipped by White House Custom Colour.</p>
+          <p class="cta-wrap">
+            <!-- Replace PASTE-WHCC-LINK-11X14 with the WHCC Payment Link for the $44.95 11x14 Hahnemühle Photo Rag print. Checkout is Stripe, not Square. -->
+            <a class="shop-btn" href="PASTE-WHCC-LINK-11X14">Acquire Print</a>
+            <span class="cta-note">Opens a WHCC checkout (Stripe) in a new tab. The print is drop-shipped. Shipping is added at checkout.</span>
+          </p>
+        </article>
+
+        <article class="pkg" aria-labelledby="pkg-print-framed">
+          <p class="pkg-kicker">Framed gift print</p>
+          <h3 id="pkg-print-framed">11×14 framed and matted print</h3>
+          <p class="price">$119</p>
+          <p>Coming Soon!<br><br>A giclée print on matte paper, with a black frame and a white mat, ready to hang. Fulfilled by Printful. This is a finished gift print, not the Hahnemühle Photo Rag used for the loose archival sizes.</p>
+          <p class="cta-wrap">
+            <!-- Replace PASTE-PRINTFUL-LINK-FRAMED-11X14 with the Square Online (Printful) product URL or Square Payment Link for the $119 11x14 framed and matted giclée. Payment stays in Square; Printful fulfills. -->
+            <a class="shop-btn" href="PASTE-PRINTFUL-LINK-FRAMED-11X14">Acquire Print</a>
+            <span class="cta-note">Opens a Square checkout in a new tab. Printful prints and ships the order. Shipping is added at checkout.</span>
+          </p>
+        </article>
+
+        <article class="pkg" aria-labelledby="pkg-print-cards">
+          <p class="pkg-kicker">Gift cards</p>
+          <h3 id="pkg-print-cards">Set of ten 5×7 notecards</h3>
+          <p class="price">$28</p>
+          <p>Coming Soon!<br><br>Ten 5×7 notecards on matte stock, with envelopes, fulfilled by Printful. A smaller gift option, on the same giclée matte paper as the framed print, not the archival cotton rag.</p>
+          <p class="cta-wrap">
+            <!-- Replace PASTE-PRINTFUL-LINK-NOTECARDS with the Square Online (Printful) product URL or Square Payment Link for the $28 set of ten 5x7 notecards. Payment stays in Square; Printful fulfills. -->
+            <a class="shop-btn" href="PASTE-PRINTFUL-LINK-NOTECARDS">Acquire Custom Cards</a>
+            <span class="cta-note">Opens a Square checkout in a new tab. Printful prints and ships the order. Shipping is added at checkout.</span>
+          </p>
+        </article>
+      </div>
+
+      <p class="shop-note fine">Prices above do not include shipping.</p>
+    </section>
+
+    <section id="books" aria-labelledby="books-heading">
+      <br>
+      <h2 id="books-heading">Books</h2>
+      
+      <article class="book-block">
+        <a href="https://www.amazon.com/dp/B0HLM9YFMK" target="_blank" rel="noopener">
+          <img class="book-cover" src="images/vol1.png" width="683" height="963" alt="Cover of Frontiers of the Lower James River, Part One: Ice Age to 1606">
+        </a>
+        <div>
+          <h3><i>Frontiers of the Lower James River, Part One: Ice Age to 1606</i></h3>
+          <p class="book-meta">Brian Bray. Greater Barrington Press, 2026. 644 pages, with more than 100 images, maps, surveys, and portraits. Paperback, $32.98 on Amazon. ISBN 979-8174318106.</p>
+          <p>The history of Virginia’s native and colonial ancestors from the Ice Age through mound-building, copper-trading, and Spanish contact eras to Ralegh's Roanoke Island colony. This first installment ends in late as December 1606 as Captain Newport and his mariners and colonists gather around their three ships by London's docks. Three six chapters of this book tell the story of six successive cultural frontiers across Virginia's landscapes, from early mammmoth-hunters and pottery-makers to explorers of the European Age of Discovery. The book provides the link between prehistoric and early historic contexts which sets the stage for the stories of later families to live in Virginia.</p>
+          <p>
+            <center><a class="shop-btn" href="https://www.amazon.com/dp/B0HLM9YFMK" target="_blank" rel="noopener">Find on Amazon</a></center>
+            <span class="cta-note"> </span>
+          </p>
+        </div>
+      </article>
+
+      <p class="shop-intro">Online excerpts:</p>
+      <ul class="other-works">
+        <li>Chapters 2 through 4: <i>Savannah River, Old Copper, and Mississippian Frontiers: Overlapping Boundaries Creating Ethnogenesis</i>, on <a href="https://doi.org/10.5281/zenodo.22983750">Zenodo</a> (DOI: 10.5281/zenodo.22983750).</li>
+        <li>Chapter 6 excerpt: <i>Architects of an Arthurian Empire</i> — on <a href="https://doi.org/10.5281/zenodo.23683295">Zenodo</a> (DOI: 10.5281/zenodo.23683295).</li>
+      </ul>
+    </section>
+
+<br><br>
+
+    <section id="research" aria-labelledby="research-heading">
+      <h2 id="research-heading">Genealogical Services</h2>
+
+      <h3 id="short">Short Research Questions</h3>
+      <p class="shop-intro">These are requests that require only a few hours of labor or less.</p>
+
+      <div class="shop-packages">
+        <article class="pkg" aria-labelledby="pkg-consult">
+          <p class="pkg-kicker">Investigate One Specific Question</p>
+          <h3 id="pkg-consult">Overcome a Brick Wall</h3>
+          <p class="price">$25</p></center>
+          <p>Send in what's got you stumped and if we can't locate additional documentation or evidence relating to your problem, then we'll refund your money. Note this is not an in-depth report but just a solution offered to a particularly elusive problem.</p>
+          <p class="cta-wrap">
+            <center><a class="shop-btn" href="https://square.link/u/EcxrSfpC">Complete the Form</a></center></a>
+            <span class="cta-note">Opens a Square form in a new tab, then payment.</span>
+          </p>
+        </article>
+
+        <article class="pkg" aria-labelledby="pkg-lookup">
+          <p class="pkg-kicker">Document Retrieval</p>
+          <h3 id="pkg-lookup">Single local-record lookup</h3>
+          <p class="price">$55 <span>+$20 per additional record</span></p>
+          <p>One specified record or file pulled at a local repository. Additional documents from the same visit are $20 each. Any additional repository charges will also be billed to the client.</p>
+          <p class="cta-wrap">
+            <!-- Replace PASTE-SQUARE-LINK-LOOKUP-55 with the Square Payment Link for the $55 single-record lookup. Add copy fees and extra documents ($20 each) as Square modifiers or bill them afterward. -->
+            <center><a class="shop-btn" href="PASTE-SQUARE-LINK-LOOKUP-55">Complete the Form</a></center>
+            <span class="cta-note">Opens a Square form in a new tab. Name the record and the place to look, then pay. Copy fees may be added.</span>
+          </p>
+        </article>
+
+      </div>
+
+      <h3 id="reports">Longer Reports</h3>
+      <p class="shop-intro">These are commissions for tailored family historical literature involving significantly more time and labor.</p>
+      
+      <div class="shop-packages">
+        <article class="pkg" aria-labelledby="pkg-short">
+          <p class="pkg-kicker">Tailored Research</p>
+          <h3 id="pkg-short">Deep Family history report, 3 to 5 pages</h3>
+          <p class="price">$275</p>
+          <p>This investment funds many hours of thoughtful research and writing to produce a tailored family narrative worth sharing with loved ones, carefully sourced with census records, birth certificates, and other primary sources.</p>
+          <ul>
+            <li>Tight chronological historical narrative equivalent to ten to fifteen pages of 12-point, 1.5-spaced text</li>
+            <li>Color copies of original primary source documents a bibliography</li>
+            <li>custom cover sheet</li>
+            <li>Digital PDF copy</li>
+            <li>Customized binder physical copy</li>
+          </ul>
+          <p class="cta-wrap">
+
+            <center><a class="shop-btn" href="https://square.link/u/K76DL80x">Complete the Form</a></center>
+            <span class="cta-note">Opens a Square form in a new tab for family names, optional period of interest, and payment. Choose the binder add-on there if you want a printed copy.</span>
+          </p>
+        </article>
+
+        <article class="pkg" aria-labelledby="pkg-long">
+          <p class="pkg-kicker">Tailored Research</p>
+          <h3 id="pkg-long">Deeper Family history report, 10 to 15 pages</h3>
+          <p class="price">$600</p>
+          <p>Our most serious package, amounting to between ten and fifteen pages of tight, original, narrative history based on documentary research. We can tailor the account more specifically to a specific time period, or a specific family line, or we can treat your family history very broadly across different branches and times.</p>
+          <ul>
+            <li>Tight chronological historical narrative equivalent to three to five pages of 12-point, 1.5-spaced text</li>
+            <li>Color copies of original primary source documents a bibliography</li>
+            <li>custom cover sheet</li>
+            <li>Digital PDF copy</li>
+            <li>Customized binder physical copy</li>
+          </ul>
+          <p class="cta-wrap">
+            <center><a class="shop-btn" href="https://square.link/u/JdcYFEj5">Complete the Form</a></center>
+            <span class="cta-note">Opens a Square form in a new tab for family names, optional period of interest, and payment.</span>
+          </p>
+        </article>
+
+
+      </div>
+
+      <h3 id="how">How an order works</h3>
+      <ol class="shop-steps">
+        <li>
+          <center><span class="num">1</span></center>
+          Consider what you specifically want to know about your family, how much you already know, and which of the above services best suits your particular needs. Feel free to <a >send us an email</a> if you have any questions.
+        </li>
+        <li>
+          <center><span class="num">2</span></center>
+          Once you've selected a package by clicking its red button, our payment processor will ask you a few short and simple questions about who your parents and grandparents were (as best you know), and any other helpful information. Then submit.
+        </li>
+        <li>
+          <center><span class="num">3</span></center>
+          Then just sit back and wait for updates via email, so stay posted! If we need additional information, we may also call you. Your digital copy is delivered via email and your physical copy can be shipped or picked up locally at the Blacksburg, Pearisburg, or Dublin Wal-Marts.</span>
+        </li>
+      </ol>
+
+    </section>
+
+    <section id="faq" aria-labelledby="faq-heading" class="faq">
+      <h2 id="faq-heading">FAQs</h2>
+
+      <details>
+        <summary>Does the family have to be from the New River or James River valleys?</summary>
+        <p>No. That is our area of specialization, but we can access records from across the continental United States and some foreign databases.</p>
+      </details>
+
+      <details>
+        <summary>What if little or nothing can be found?</summary>
+        <p>If we can't find enough information about your family to justify your order, we will refund you in full.</p>
+      </details>
+
+      <details>
+        <summary>What happens to the information I provide?</summary>
+        <p>Personal information is not shared with any third-party except our payment processors, each of which (Printful, Amazon, SquareUp, etc.) have their own privacy policies. The historical information we uncover about your ancestors (from up to around the 1950s or earlier) might subsequently appear on our website and take its place among the wider tapestry of regional history. If we don't have enough information to get started in our searches, our genealogist may contact you for additional information.</p>
+      </details>
+
+      <details>
+        <summary>What should I have on hand before I order?</summary>
+        <p>The birth names of your four grandparents and the dates on which they were born is about the gold standard of information you could provide, but we will work with whatever you can give us. The more information you provide up front, generally the more information we can find more quickly, resulting in a better final product. Any places, dates, occupations, military service, or family stories you already have will help narrow the search.</p>
+      </details>
+
+      <details>
+        <summary>How do the member and local-resident prices work?</summary>
+        <p>Members of Giles County Historical Society may be eligible for discounts and other bonuses. If you are a member, <a href="mailto:bbray@newrivergenealogy.org?subject=Historical%20Society%20Discounts">email the webmaster</a> and let us know which service interests you, and we will send a discounted invoice via PayPal.</p>
+      </details>
+
+      <details>
+        <summary>Can this help with a search for biological parents?</summary>
+        <p>Sometimes people who were adopted as children want to learn about their biological parents. In one case we were able to historically identify the suspected parents of a little girl adopted from a Catholic orphanage in the 1960s, but the individual in this case had already found a DNA match to a family in the New River Valley that allowed a larger story to be reconstructed. Every case is different. Contact us in advance if you have a more difficult case like this, and we can do some preliminary research to make sure we can find some leads before you invest in more detailed information.</p>
+      </details>
+
+      <details>
+        <summary>How is payment made?</summary>
+        <p>Our gifts, photo prints, books, and genealogical services are all handled by separate order processors which all accept online credit card, and many accept PayPal and other forms of payment. Printful handles our gifts, WHCC handles our photo prints, our books are sold via Amazon, and SquareUp and PayPal handle our genealogical invoices. </p>
+      </details>
+
+      <details>
+        <summary>How are the photo prints paid for and shipped?</summary>
+        <p>The 8×10 and 11×14 archival prints use a WHCC payment link. WHCC's checkout is through the Stripe payment processor, and they ship the print to the address you give them. The framed print and the notecards are paid through Square and fulfilled by Printful. Shipping is added at checkout in both cases.</p>
+      </details>
+
+      <details>
+        <summary>How long does the work take?</summary>
+        <p>We will return responses to short research inquiries within three business days and longer research products typically between one and two weeks. We remain in contact with you during that time to inform you on the status of your report and any unexpected revelations which might impact research.</p>
+      </details>
+    </section>
+
+
+<br>
+<br>
+<br>
+
+<a href="index.html">
+<div class="divider-container">
+	<hr class="divider-line">
+	<img src="images/footer.png" alt="Home" class="footer-img">
+</div>
+</a>
+
+</td>
+</tr>
+</table>
+</center>
+</body>
+</html>

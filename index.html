@@ -1,0 +1,424 @@
+<html>
+<head>
+	<title>New River Genealogy</title>
+	<link href="css.css" rel="stylesheet">
+	<link href="site-width.css" rel="stylesheet">
+        <link href="nav-donate.css" rel="stylesheet">
+	<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+	<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+	<link rel="icon" type="image/x-icon" href="images/favicon.ico">
+	<link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+	<link rel="manifest" href="site.webmanifest">
+	<script src="darkmode.js"></script>
+	
+<! Fall link color is #ff0000.>
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VQG4X7P7NB"></script>
+<script>
+	window.dataLayer = window.dataLayer || [];
+	function gtag(){dataLayer.push(arguments);}
+	gtag('js', new Date());
+
+	gtag('config', 'G-VQG4X7P7NB');
+</script>
+
+</head>
+
+<body>
+<center>
+<table class="page-container" width="90%">
+<tr>
+<td>
+
+<! header>
+
+<hr>
+<center><img src="images/nrha.png" width="75%"></center>
+
+
+<center>
+<table width="100%" class="nrg-header-bar">
+<tr>
+<td width="33%" align="left">Est. Oct.<br>MMXXVI</td>
+<td width="33%" align="center" class="vert-align-mid nrg-header-search-cell">
+
+<center>
+Search this website:<br>
+<form class="nrg-header-search" action="/search.html" method="get">
+  <label for="search-query"></label>
+  <input id="search-query" name="q" type="search" required>
+  <button type="submit">Search</button>
+</form>
+</center>
+
+<ul id="search-results" aria-live="polite"></ul>
+
+<script>
+  const form = document.querySelector("#site-search");
+  const resultsList = document.querySelector("#search-results");
+
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+
+    const query = form.elements.q.value.trim();
+    resultsList.replaceChildren();
+
+    try {
+      const url = `/searchapi/api/search?q=${encodeURIComponent(query)}`;
+      const response = await fetch(url);
+
+      if (!response.ok) {
+        throw new Error(`Search returned HTTP ${response.status}`);
+      }
+
+      const data = await response.json();
+      console.log("Search response:", data);
+
+      resultsList.replaceChildren();
+
+      if (!Array.isArray(data.results)) {
+        throw new Error("Response did not contain a results array");
+      }
+
+      if (data.results.length === 0) {
+        resultsList.textContent = "No matching pages found.";
+        return;
+      }
+
+      for (const result of data.results) {
+        const item = document.createElement("li");
+        const link = document.createElement("a");
+        const excerpt = document.createElement("p");
+
+        link.href = result.url;
+        link.textContent = result.title;
+        excerpt.textContent = result.excerpt;
+
+        item.append(link, excerpt);
+        resultsList.append(item);
+      }
+    } catch (error) {
+      console.error("Search failed:", error);
+      resultsList.textContent = "Could not search right now. Please try again.";
+    }
+  });
+</script>
+
+
+</td>
+<td width=33% align=right>
+
+Winter Edition<br>
+
+<script language="javascript">
+
+dayName = new Array("Sun.", "Mon.", "Tues.", "Wed.", "Thur.", "Fri.", "Sat.");
+monName = new Array("Jan. ", "Feb. ", "Mar.", "Apr.", "May.", "Jun.", "Jul.", "Aug.", "Sept.", "Oct.", "Nov.", "Dec.");
+
+today = new Date();
+
+document.write(dayName[today.getDay()] + " " + monName[today.getMonth()] + " " + today.getDate() + ", " + today.getFullYear() );
+
+</script>
+
+</td>
+</tr>
+</table>
+</center>
+
+<hr>
+
+<nav class="nrg-nav" aria-label="Time period and county">
+  <details class="nrg-menu" name="nrg-nav">
+    <summary><b>Select a Time Period</b></summary>
+    <div class="nrg-menu-panel">
+      <a href="prehistory.html">Prehistory</a>
+      <a href="colonial.html">Colonial</a>
+      <a href="revolution.html">Revolutionary</a>
+      <a href="republic.html">Early Republic</a>
+      <a href="jeffersonian.html">Jeffersonian</a>
+      <a href="jacksonian.html">Jacksonian</a>
+      <a href="civilwar.html">1850s and Civil War</a>
+      <a href="reconstruction.html">Reconstruction</a>
+      <a href="gilded.html">Gilded Age</a>
+      <a href="worldwars.html">World Wars</a>
+      <a href="postwar.html">Postwar</a>
+    </div>
+  </details>
+
+  <img src="images/pompkin.gif" height="20" alt="">
+
+  <details class="nrg-menu" name="nrg-nav">
+    <summary><b>Select a County</b></summary>
+    <div class="nrg-menu-panel">
+      <a href="articles/augusta-county.html">Augusta (Est. 1738)</a>
+      <a href="articles/botetourt-county.html">Botetourt (1770)</a>
+      <a href="articles/fincastle-county.html">Fincastle (1772)</a>
+      <a href="articles/montgomery-county.html">Montgomery (1776)</a>
+      <a href="articles/wythe-county.html">Wythe (1789)</a>
+      <a href="articles/grayson-county.html">Grayson (1793)</a>
+      <a href="articles/tazewell-county.html">Tazewell (1799)</a>
+      <a href="articles/giles-county.html">Giles (1806)</a>
+      <a href="articles/floyd-county.html">Floyd (1831)</a>
+      <a href="articles/mercer-county.html">Mercer (1837)</a>
+      <a href="articles/monroe-county.html">Monroe (1837)</a>
+      <a href="articles/pulaski-county.html">Pulaski (1839)</a>
+      <a href="articles/craig-county.html">Craig (1851)</a>
+      <a href="articles/wise-county.html">Wise (1856)</a>
+      <a href="articles/bland-county.html">Bland (1861)</a>
+    </div>
+  </details>
+</nav>
+
+<hr>
+
+<nav class="nrg-nav" aria-label="Site sections">
+  <a class="nrg-nav-btn" href="families.html"><b>Early Families</b></a>
+  <img src="images/pompkin.gif" height="20" alt="">
+  <a class="nrg-nav-btn" href="genealogy.html"><b>Prints, Books, Services</b></a>
+  <img src="images/pompkin.gif" height="20" alt="">
+  <a class="nrg-nav-btn" href="jhj.html"><b>Johnston House Journal</b></a>
+</nav>
+
+<hr>
+
+<! two-column newspaper>
+
+<center>
+<table width="100%" class="nrg-article-cols">
+<tr>
+<td width="45%" valign=top style="text-align: justify;">
+
+	<h1>Featured Pages</h1>
+
+<p><a href="jhj/jhj-01-01-07.html"><b><i>My Dear Mother</i>: Twenty-five-year-old Captain David French's Letter to His Mother in Pearisburg</b></a> -- Written the Same Day Union Troops Entered the Town<br>
+
+<center><img src="images/french-letter.png" width=60%></center><br>
+
+<i>My Dear Mother,<br>
+I received your most welcome and long looked for letter last night between 12 and one o'clock....</i><br><br>
+
+<a href="jhj/jhj-01-01-07.html">Click here to read the rest of French's letter</a>, published in the inaugural edition of the <i>Johnston House Journal</i>.<br>
+
+</p>
+
+<hr>
+<p><a href="articles/fort-ancient-in-virginia.html"><b>"Fort Ancient" Frontiers in Virginia</b></a>--Prehistoric Ancestors of the Shawnee and Other Tribes
+
+<center><a href="articles/fort-ancient-in-virginia.html"><img src="images/mississippians.png" width=80%></a></center><br>
+
+Other recent pages:<br><br>
+
+- Civil War: <a href="letters/mccausland-dorman.html">Arrest of Asa Anderson: A "Great Villain"</a><br>
+- Civil War: <a href="letters/peck-james.html">John Peck and His Co. See "Mysterious Objects"</a><br>
+- Revolution: <a href="letters/preston-washington.html">Col. William Preston to Col. George Washington</a><br><br>
+
+</p>
+
+<hr>
+<hr>
+
+	<h1>News & Updates</h1>
+	<p><b>Dec. 16, 2026.</b> As we prepare a new edition of David E. Johnston's <i>History of Middle New River Settlements</i> (the first annotated edition that is not simply a facsimile), content from that book relevant to family and article pages is now being added regularly, such as to the new page for the <a href="articles/forks-of-yadkin.html">Battle of the Shallow Ford of the Yadkin</a> in which <a href="families/pearis.html">Captain George Pearis</a> was wounded in his shoulder. The new edition of Johnston's work will incorporate genealogical research conducted since his own massive contribution.</p>
+	<hr>
+	<p><b>Dec. 9, 2026.</b> The <a href="articles/french-and-indian.html">French and Indian War</a> page has been expanded, as have the <a href="families/preston.html">Preston</a>, <a href="families/ingles.html">Ingles</a>, <a href="families/barger.html">Barger</a>, and other family pages of those involved in that conflict. A page has been added with Preston's <a href="articles/sandy-expedition.html">Journal of the Sandy Expedition</a>.</p>
+	<hr>
+	<p><b>Dec. 1, 2026.</b> Along with some twenty or thirty more family pages added in the last week or so, some significant adjustments have now also been made to help the site display properly on more devices. County photo galleries will be coming later, beginning with Montgomery, Giles, and Pulaski.</p>
+	<hr>
+	<p><b>Nov. 25, 2026.</b> Among recent additions to the family history database are the <a href="families/hughes.html">Hughes</a> and <a href="families/wilburn.html">Wilburn</a> families who came up the Roanoke River from North Carolina during the Revolutionary era. Hughes was one of at least three families (the others being a William Tracy Sarver and a John Roe) who were recorded by their peers as being Tories, or loyalists to the British cause during the Revolution. According to David E. Johnston's history of the New River Valley, Hughes evaded harrassment by the patriot rebels during that war by living in the woods near the head of Pipestem Creek, and by the place that was named Dave's Knob in his honor.<br><br>
+	A page has also been added for the <a href="families/hale.html">Hale</a> family, one of the earliest to hold land rights along Wolf Creek near what became Narrows in Giles County.</p>
+	<hr>
+	<p><b>Nov. 20, 2026.</b> A page has been added for <a href="families/floyd.html">John Floyd</a> the New River Valley pioneer, who led a very colorful life. He was an explorer, surveyor, officer in the Revolutionary War on the western frontiers, and founding father of Kentucky. He was with the group of surveyors on the Ohio River when Dunmore's War developed, and <a href="families/preston.html">Col. Preston</a> at Smithfield sent <a href="families/boone.html">Daniel Boone</a> to warn him to quickly return. Floyd's party of surveyors was attacked first, and Floyd traveled sixteen days before reaching British settlers at Clinch Mountain in the headwaters of the Tennessee River. Floyd helped rescue Jemima Boone in 1776, then served as a privateer against the British navy when the Revolution broke out. The British captured him and sent him to be imprisoned at Portsmouth, England, but Floyd escaped his confinement to France, where Arthur <a href="families/lee.html">Lee</a> and Benjamin Franklin were among those to assist him in returning safely to Virginia. He returned to fighting on the western frontiers with General George Rogers Clark, and in the process helped establish what became Louisville, Kentucky, as well as early settlements in Jefferson County, Kentucky, and elsewhere on those frontiers. He was appointed by officials in Virginia as one of Kentucky's first two judges. His son, also named John Floyd (who married Col. Preston's daughter Letitia), served as a representative, Governor of Virginia (1830 to 1834), and ran for the US presidency in 1832 as a Nullifier candidate, receiving a number of electoral votes that year but losing the election to Andrew Jackson.<br><br>
+	Pages for the <a href="families/echols.html">Echols</a>, <a href="families/buchanan.html">Buchanan</a>, and <a href="families/mcclaugherty.html">McClaugherty</a> families have also been added, as well as a page for <a href="families/people/pocahontas.html">Pocahontas, or Rebecca Rolf(e)</a>.</p>
+	<hr>
+	<p><b>Nov. 16, 2026.</b> Pages for the families of <a href="families/crockett.html">Walter Crockett</a> (Wythe County's first Clerk of Court), <a href="families/pepper.html">Samuel Pepper</a> (of Pepper's Ferry fame), <a href="families/fletcher.html">Joseph Fletcher</a>, and <a href="families/bowles.html">William Bowles</a> are now online, along with a number of others. The page for <a href="families/pearis.html">George Pearis</a> has expanded into an ongoing research project.</p>
+	<hr>
+	<p><b>Nov. 14, 2026.</b> Among many other recent changes, there is now a light/dark mode option. For those whose screens are a little too bright for reading, the dark mode can help ease eye strain. Many new family pages have also been added in recent days, including the <a href="families/black.html">Black</a> family of Blacksburg. There are now county pages to which additional data will be added, and <a href="games/great-wagon-road.html">a New River version of the old Oregon Trail game</a> is now linked in the colonial section.</p>
+	<hr>
+	<p><b>Nov. 7, 2026.</b> A search feature, long in the works, has been added to the home page. For now it only returns exact spellings of words and does not respond well to phrases or multiple keywords. Even as it stands, it should be a major convenience to researchers!</p>
+	<hr>
+	<p><b>Nov. 5, 2026.</b> The <a href="prehistory.html">prehistory page</a> has been revamped with additional information added on the primary ancestral cultures of the <a href="articles/shawnee.html">Shawnee</a>. The page on prehistoric <a href="articles/fort-ancient.html">"Fort Ancient" groups</a> and their relationship to the historic Shawnee is the first "featured" page where we hope to highlight the significance of time periods, frontiers, events, families, and people relevant to New River Valley genealogy and history.<br>
+	<hr>
+	<p><b>Nov. 3, 2026.</b> Wood's letter describing <a href="articles/needham-and-arthur.html">the adventures of James Needham and Gabriel Arthur</a> is now up, along with early <a href="letters/general-assembly.html">acts of the General Assembly</a> regarding westward expansion and land rights. These documents offer important early testimony on western native frontiers leading up to Bacon's Rebellion in 1676, as well as information on some early Virginia pioneers.</p>
+	<hr>
+	<p><b>Oct. 29th, 2026.</b> Lots of landing pages for early families have been added to the <a href="families.html">family database</a>, but there are still lots more to go. Pages for a few early governors and the <a href="articles/third-supply.html">Third Supply</a> are also up, as many of Virginia's very earliest families arrived with that 1609 fleet (almost all of the original 1607 colonists already by then being dead). Additional primary source accounts will also be added in the coming weeks. The larger project is ambitious, but for a rolling start it's been a solid first month of progress.</p>
+	<hr>
+	<p><b>Oct. 21st, 2026.</b> We have discovered another Revolutionary War patriot line from Montgomery, Giles, and other counties of the New River Valley which is not noted in the 1970s Giles Research Committee's <i>Families</i> volumes: <a href="families/reed-nrv.html">Andrew Reed</a> and his descendants.<br>
+<hr>
+	<p><b>Oct. 18th, 2026.</b> The section on prehistory now has pages on <a href="articles/paleoindian.html">Paleoindians</a>, <a href="articles/savannah-frontiers.html">Savannah River</a> frontiersmen, the <a href="articles/fort-ancient-in-virginia.html">Fort Ancient</a> people in Virginia, and also the historic <a href="articles/virginia-siouans.html">Siouan</a> and <a href="articles/shawnee.html">Shawnee</a> tribes, including detailed maps of archaeological and linguistic distributions taken from <i>Frontiers of the Lower James River, Part One</i>. More information will be added to these pages as time goes on.<br>
+<hr>
+	<p><b>Oct. 15th, 2026.</b> A transcription of the <a href="articles/bland-and-wood.html">1650 Bland and Wood Expedition</a>, a page for the <a href="articles/drapers-meadow.html">Draper's Meadow Massacre</a>, and pages for the <a href="families/jones-nrv.html">Jones</a> and early <a href="families/wood-jamestown.html">Wood</a> family are now added. The Bland Expedition involved Colonel Abraham Wood, who later sent Batte and Hallom from Fort Henry to do additional exploration in 1671. Almost a century later, the 1755 Draper's Meadow Massacre resulted in the death of <a href="families/patton.html">Colonel James Patton</a>, uncle of <a href="families/preston.html">Colonel William Preston</a> (then at Philip <a href="families/lybrook.html">Lybrook</a>'s on Sinking Creek, helping him harvest a field), as well as the abduction of <a href="families/people/ingles-mary.html">Mary Draper Ingles</a>, who later escaped back to the New River.<br>
+
+<hr>
+<a href="news.html"><b>Archived News and Updates</b></a>
+
+<hr>
+<hr>
+
+
+	<h1><i>Frontiers of the Lower James River</i></h1>
+
+<center><h2><i>Part One: Ice Age to 1606</i></h2></center>
+
+<p>The research into regional Native Americans and North American prehistory on this website summarizes more detailed research laid out in <i>Frontiers of the Lower James River, Part One</i>, which narrates Virginia's prehistory from the end of the Ice Age into the early colonial explorations and settlements of the Spanish, French, and English, stopping just short of Jamestown's 1607 founding.<br>
+
+<center><a href="href="https://www.amazon.com/dp/B0HLM9YFMK""><img src="images/vol1.png" width=50% class="column-image"></a></center><br>
+
+<hr>
+
+</td>
+
+<td width="45%" valign=top style="text-align: left;">
+
+
+
+<h1>Johnston House Journal</h1>
+
+<center><a href="jhj.html"><img src="images/jhj.png" width=50% class="column-image"></a></center><br>
+
+The inaugural edition of the <i>Johnston House Quarterly</i> is out. This is a quarterly publication mailed to members of the Giles County Historical Society. Read the <a href="jhj.html">latest articles online for free</a>. If you would be interested in contributing an article on New River Valley history, archaeology, or genealogy, <a href="mailto:bbray@newrivergenealogy.org">contact the webmaster</a>.<br><br>
+
+
+<hr><hr>
+<h1>Primary Source Materials</h1>
+
+<b>
+<center>Colonial</center><br>
+<a href="letters/general-assembly.html">Acts of the Assembly Encouraging Westward Settlement, 1642-1660</a><br><br>
+<a href="articles/bland-and-wood.html">Journal of Edward Bland's Westward Journey, 1650</a><br><br>
+<a href="articles/batte-and-hallom.html">Journal of Batte and Hallom Expedition, 1671</a><br><br>
+<a href="articles/needham-and-arthur.html">Needham and Arthur's Adventures, 1673-1674</a><br><br>
+<a href="articles/sandy-expedition.html">Preston's Journal of the Sandy Expedition, 1756</a><br><br>
+
+
+<br>
+<center>Revolutionary War</center><br>
+<a href="letters/dunmore-index.html">Dunmore's War Collection, 1774</a><br><br>
+
+<br>
+<center>Civil War</center><br>
+<a href="letters/index.html">Civil War Letters of the New River Valley</a><br><br>
+
+<br>
+<center>Early County Records</center><br>
+
+<a href="counties.html">Counties Page</a><br><br>
+
+<a href="articles/augusta-county.html">Augusta County (Est. 1738)</a><br><br>
+
+<a href="articles/botetourt-county.html">Botetourt County (Est. 1770)</a><br><br>
+
+<a href="articles/fincastle-county.html">Fincastle County (Est. 1772)</a><br><br>
+
+<a href="articles/montgomery-county.html">Montgomery County (Est. 1776)</a><br><br>
+
+<a href="articles/greenbrier-county.html">Greenbrier County (Est. 1778)</a><br><br>
+
+<a href="articles/wythe-county.html">Wythe County (Est. 1789)</a><br><br>
+
+<a href="articles/grayson-county.html">Grayson County (Est. 1793)</a><br><br>
+
+<a href="articles/tazewell-county.html">Tazewell County (Est. 1799)</a><br><br>
+
+<a href="articles/giles-county.html">Giles County (Est. 1806)</a><br><br>
+
+<a href="articles/floyd-county.html">Floyd County (Est. 1831)</a><br><br>
+
+<a href="articles/pulaski-county.html">Pulaski County (Est. 1839)</a><br><br>
+
+<a href="articles/craig-county.html">Craig County (Est. 1851)</a><br><br>
+
+<a href="articles/wise-county.html">Wise County (Est. 1856)</a><br><br>
+
+<a href="articles/bland-county.html">Bland County (Est. 1861)</a><br><br>
+
+
+</b>
+
+<br>
+
+<br><br>
+
+<br><br>
+
+<hr>
+<hr>
+
+	<h1>Uncover Family Secrets</h1>
+	<center><img src="images/silhouette.png" width="55%"></center>
+	
+	<p>You are the result of historical processes that began long before you were born. Your life is the continuation of a family story, but what <i>is</i> that story?<br><br>
+	
+	Only a few in any family typically go to any effort to preserve and pass down their ancestors' memories, stories, and legacies. Those who do make that investment tend to already appreciate how their lives can be enriched with this information. Just as an individual's memory is invaluable to live a fulfilling life, so discovering the stories of your ancestors can also offer that kind of value that puts your whole life in a new perspective. Careful tracing of existing records can unlock your opportunity to better understand yourself and those closest to you within larger flows of society and history. Genealogy can seem to reveal everything from common mannerisms, dispositions, or interests stretching back centuries in a family, to common causes of death within the line.<br><br>
+
+	Whether we knew them or not, all of us descend from centuries of people who did amazing things. For every parent, there are two grandparents, four great-grandparents, eight great-greats, and so on, so that within as little as 500 years or so one may have inherited ancestry from more than 1,000 direct ancestors. Among those hundreds of direct ancestors by the Renaissance Era, it is very likely that more than a few were well-known enough to have made it into more extensive records than merely births, marriages, and deaths, and in many cases these deep ancestors were members of the clergy, nobility, or other privileged class about which additional information is usually available going into even more remote epochs. Many others are likely to have been soldiers, sailors, traders, and of course (especially in Virginia's colonial history) farmers, but even they have interesting stories to tell.<br><br>
+	 
+	One interesting individual I found in my own family tree was a man named Edward Waters, an early Jamestown colonist who was involved in the 1609 shipwreck of the <i>Sea Venture</i> on Bermuda. When factional fighting broke out between the would-be colonists and sailors on the island, Waters allegedly struck one of Newport's sailors in the head with a shovel, killing him. Condemned to death and tied to a tree to await his hanging the next morning, his colonist friends cut him down during the night and he escaped into the island, where Captain Newport eventually left him behind. Through a bizarre series of events, Waters discovered an enormously-valuable chunk of ambergris (whale fat), became the first English Governor of Bermuda (actually the only Englishman then alive on the island), and later arrived back in Virginia not as a servant but as a prominent land owner thanks to his ambergris and despite his former murder charges. An early founder of colonial Nansemond communities, the Nansemond tribe of Algonquians (a member tribe of the Powhatan Chiefdom) kidnapped him during the First Anglo-Powhatan War but did not harm him, ransoming him back to officials Jamestown as that conflict drew to a close. Acting-governor John Pott appointed Waters commander of Elizabeth City (present-day Hampton) in the late 1620s, making him a member of the colonial council.<br><br>
+	
+	Historical figures in Virginia as early as Waters left behind many generations of children who married into many other families to became ancestral to more American families today than commonly appreciated. It is difficult to imagine what one might discover in one's family tree until the work is actually commenced and the details are dug out to light. Claim your own report or just have us try to resolve a research problem for you from our <a href="genealogy.html">genealogical services page</a>.<br><br>
+
+Become a member of the <a href="https://www.gilescountyvirginiahistory.com">Giles County Historical Society</a> for $35 per year and receive a free genealogical lead and 4 issues of the <i>Johnston House Journal</i> annually with your membership.<br><br>
+
+</p>
+
+<h1>Other Historical Resources</h1>
+
+Aside from NewRiverGenealogy.org, you might also find useful historical and genealogical information at the following online resources:<br><br>
+
+<a href="http://newrivernotes.com/">New River Notes</a> -- Website of the Grayson County Historical Society since 1998.<br><br>
+
+<a href="http://www.wildernessroadregionalmuseum.com/about/">Wilderness Road Regional Museum</a> -- Official website of the Wilderness Road Museum, dedicated to the early foot and wagon path by which thousands of migrant families came westward through the Appalachian Mountains.<br><br>
+
+<a href="http://historicsmithfield.org/">Historic Smithfield</a> -- Official website of the Smithfield Plantation, former residence of Revolutionary leader William Preston.<br><br>
+
+<a href="http://www.radfordva.gov/505/New-River-Heritage-Coalition">New River Heritage Coalition</a> -- A local government-sponsored coalition of regional historical and cultural resources.<br><br>
+
+</td>
+</tr>
+</table>
+</center>
+
+<br>
+
+<! footer>
+<div id="footer">
+
+<center>
+<table width="100%">
+<tr>
+<td width=33% align=center><img src="images/alan.png" height=120px><img src="images/jimmy.png" height=120px><br>
+Alan R. Neely & Jimmy Turner, founding sponsors.<br><br>
+
+Best viewed on a desktop or tablet.<br>
+We just launched October 2026; Check back for updates.<br>
+</td>
+<td width="33%" class="vert-align-mid">
+<center>
+<b>Help us stay online and expanding!</b><br><br>
+<div class="nrg-donate">
+  <a class="nrg-donate-btn" href="https://square.link/u/LDn37FZj?src=embed" target="_blank" rel="noopener">Donate</a>
+</div>
+</center>
+</td>
+<td width=33% align=center>
+<center>
+<img src="images/IAPWE-Logo.png"><br>
+Managing historian, genealogist, and webmaster Brian Bray,<br>
+Writer for <i>TheCollector.com</i>; 
+IAPWE Professional Member; 
+Board of Directors, Giles County Historical Society.
+</center></td>
+</tr>
+</table>
+</center>
+</div>
+
+</td>
+</tr>
+</table>
+</center>
+
+<br><br>
+</body>
+</html>
