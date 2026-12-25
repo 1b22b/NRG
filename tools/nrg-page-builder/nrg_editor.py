@@ -194,8 +194,12 @@ class Editor(object):
     def __init__(self, root):
         self.root = root
         root.title("NRG Page Builder")
-        root.geometry("1180x780")
-        root.minsize(900, 560)
+        sw = root.winfo_screenwidth()
+        sh = root.winfo_screenheight()
+        win_w = min(1100, max(780, sw - 60))
+        win_h = min(660, max(480, sh - 100))
+        root.geometry("%dx%d" % (win_w, win_h))
+        root.minsize(780, 480)
         self.loading = False
         self.dirty = False
         self.category = "notes"
@@ -208,25 +212,47 @@ class Editor(object):
 
         # ---- header: active output folder
         header = ttk.Frame(root, padding=(8, 6, 8, 2))
-        header.pack(fill="x")
+        header.pack(side="top", fill="x")
         ttk.Label(header, text="NRG Page Builder",
                   font=("DejaVu Sans", 12, "bold")).pack(side="left")
         self.output_label = ttk.Label(header, text="", anchor="e")
         self.output_label.pack(side="right")
 
+        # ---- bottom bar (packed BEFORE outer so it is never clipped on shorter screens)
+        bar = ttk.Frame(root, padding=(8, 4, 8, 8))
+        bar.pack(side="bottom", fill="x")
+        ttk.Button(bar, text="Save", command=self.save).pack(side="left")
+        ttk.Button(bar, text="Build Site", command=self.build_site).pack(side="left", padx=4)
+        ttk.Button(bar, text="Preview in Browser", command=self.preview).pack(side="left", padx=4)
+        ttk.Button(bar, text="Set Output Folder", command=self.set_output).pack(side="left", padx=4)
+        ttk.Button(bar, text="Git Pull", command=self.git_pull).pack(side="left", padx=(16, 4))
+        ttk.Button(bar, text="Git Push", command=self.git_push).pack(side="left", padx=4)
+        self.status = ttk.Label(bar, text="", anchor="w")
+        self.status.pack(side="left", fill="x", expand=True, padx=10)
+
         outer = ttk.Frame(root, padding=8)
-        outer.pack(fill="both", expand=True)
+        outer.pack(side="top", fill="both", expand=True)
 
         # ---- left: category tabs with page lists
         left = ttk.Frame(outer)
         left.pack(side="left", fill="y", padx=(0, 8))
+
+        # Pack sidebar action buttons BEFORE notebook so they are never clipped
+        btns = ttk.Frame(left)
+        btns.pack(side="bottom", fill="x", pady=(6, 0))
+        ttk.Button(btns, text="New Page", command=self.new_note).pack(fill="x", pady=2)
+        ttk.Button(btns, text="Import from .ctb", command=self.import_ctb).pack(fill="x", pady=2)
+        ttk.Button(btns, text="Import Existing .html Page",
+                   command=self.import_html).pack(fill="x", pady=2)
+        ttk.Button(btns, text="Delete Page", command=self.delete_note).pack(fill="x", pady=2)
+
         self.notebook = ttk.Notebook(left)
-        self.notebook.pack(fill="both", expand=True)
+        self.notebook.pack(side="top", fill="both", expand=True)
         self.listboxes = {}
         for c in build_nrg.CATEGORIES:
             tab = ttk.Frame(self.notebook, padding=4)
             self.notebook.add(tab, text=c["label"])
-            lb = tk.Listbox(tab, width=32, exportselection=False)
+            lb = tk.Listbox(tab, width=30, height=10, exportselection=False)
             sb = ttk.Scrollbar(tab, orient="vertical", command=lb.yview)
             lb.configure(yscrollcommand=sb.set)
             lb.pack(side="left", fill="both", expand=True)
@@ -234,14 +260,6 @@ class Editor(object):
             lb.bind("<<ListboxSelect>>", self.on_select)
             self.listboxes[c["key"]] = lb
         self.notebook.bind("<<NotebookTabChanged>>", self.on_tab_changed)
-
-        btns = ttk.Frame(left)
-        btns.pack(fill="x", pady=(6, 0))
-        ttk.Button(btns, text="New Page", command=self.new_note).pack(fill="x", pady=2)
-        ttk.Button(btns, text="Import from .ctb", command=self.import_ctb).pack(fill="x", pady=2)
-        ttk.Button(btns, text="Import Existing .html Page",
-                   command=self.import_html).pack(fill="x", pady=2)
-        ttk.Button(btns, text="Delete Page", command=self.delete_note).pack(fill="x", pady=2)
 
         # ---- right pane
         right = ttk.Frame(outer)
@@ -256,29 +274,17 @@ class Editor(object):
         self.field_widgets = []
 
         self.format_label = ttk.Label(right, text="")
-        self.format_label.pack(anchor="w", pady=(8, 0))
+        self.format_label.pack(anchor="w", pady=(6, 0))
         self.body_help = ttk.Label(right, text="")
         self.body_help.pack(anchor="w", pady=(2, 2))
         body_frame = ttk.Frame(right)
         body_frame.pack(fill="both", expand=True)
-        self.body = tk.Text(body_frame, wrap="word", undo=True, font=("DejaVu Sans", 11))
+        self.body = tk.Text(body_frame, wrap="word", undo=True, height=10, font=("DejaVu Sans", 11))
         bsb = ttk.Scrollbar(body_frame, orient="vertical", command=self.body.yview)
         self.body.configure(yscrollcommand=bsb.set)
         self.body.pack(side="left", fill="both", expand=True)
         bsb.pack(side="right", fill="y")
         self.body.bind("<<Modified>>", self.on_body_modified)
-
-        # ---- bottom bar
-        bar = ttk.Frame(root, padding=(8, 4, 8, 8))
-        bar.pack(fill="x")
-        ttk.Button(bar, text="Save", command=self.save).pack(side="left")
-        ttk.Button(bar, text="Build Site", command=self.build_site).pack(side="left", padx=4)
-        ttk.Button(bar, text="Preview in Browser", command=self.preview).pack(side="left", padx=4)
-        ttk.Button(bar, text="Set Output Folder", command=self.set_output).pack(side="left", padx=4)
-        ttk.Button(bar, text="Git Pull", command=self.git_pull).pack(side="left", padx=(16, 4))
-        ttk.Button(bar, text="Git Push", command=self.git_push).pack(side="left", padx=4)
-        self.status = ttk.Label(bar, text="", anchor="w")
-        self.status.pack(side="left", fill="x", expand=True, padx=10)
 
         root.protocol("WM_DELETE_WINDOW", self.on_close)
         for key in build_nrg.CATEGORY_KEYS:
