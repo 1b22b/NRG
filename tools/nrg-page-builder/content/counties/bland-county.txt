@@ -1,0 +1,48 @@
+Title: Bland County, Virginia History and Early Records
+Year: 
+Slug: bland-county
+Page Title: Early Bland County Records
+Subtitle: 
+Description: 
+Format: html
+---
+Before the General Assembly officially created Bland County in 1861, the same lands had been the borderlands or frontiers of various of its neighboring counties. Some of Bland's earliest pioneers settled in what was then <a href="wythe-county.html">Wythe</a> or <a href="tazewell-county.html">Tazewell</a> counties. Others arrived from the New River via what became <a href="giles-county.html">Giles</a> County in 1806, and were for a time under that county's jurisdiction. <br><br>
+
+The Assembly reorganized the territories of Giles, Wythe, and Tazewell into Bland County during the <a href="../civilwar.html">Civil War</a> in 1861, but the same land had already been home to communities and homesteads for many years by that time. Bland County's earlier records are thus scattered among the surviving records of those other counties, at their court houses or among other collections.<br><br>
+
+A fire in 1888 destroyed much of Bland's early records from its 1861 creation through <a href="../reconstruction.html">Reconstruction</a>.<br><br>
+
+Check back later for more information!
+
+<center>
+<table>
+<tr>
+
+<td><center><b>Resource</b></center></td>
+
+<td><center><b>Description</b></center></td>
+
+</tr>
+<tr>
+
+<td><b><a href="http://www.lva.virginia.gov/collections/ccmf/VA/VA027">Bland County Microfilm at the Library of Virginia</a></b></td>
+
+<td>A collection of the following documents on microfilm, with dates beginning in the late 1800s: bonds, commissions, oaths, business/corporate/partnership records, county administrative records, court records, fiduciary records, land records, marriages, deaths, wills, military records, pension records, and tax/financial records.</td>
+
+</tr>
+<tr>
+
+<td><b><i><a href="http://archive.org/details/historyofblandco00blan">History of Bland County (Virginia)</a></i></b></td>
+
+<td>History of Bland County (Virginia)</i> was published by the Bland County Centennial Corporation in 1961, celebrating the centennial of the county's founding. It is available for free on Archive.org in multiple formats.</td>
+
+</tr>
+<tr>
+
+<td><b><a href="http://indianvillage.org">Wolf Creek Indian Village Museum</a></b></td>
+
+<td>The official website of Bland County's Wolf Creek indian Village Museum.</td>
+
+</tr>
+</table>
+</center>
