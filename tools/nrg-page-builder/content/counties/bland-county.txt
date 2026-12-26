@@ -6,9 +6,9 @@ Subtitle:
 Description: 
 Format: html
 ---
-Before the General Assembly officially created Bland County in 1861, the same lands had been the borderlands or frontiers of various of its neighboring counties. Some of Bland's earliest pioneers settled in what was then <a href="wythe-county.html">Wythe</a> or <a href="tazewell-county.html">Tazewell</a> counties. Others arrived from the New River via what became <a href="giles-county.html">Giles</a> County in 1806, and were for a time under that county's jurisdiction. <br><br>
+Before the General Assembly officially created Bland County on March 31st, 1861, the same lands had been the borderlands or frontiers of various of its neighboring counties. Some of Bland's earliest pioneers settled in what was then <a href="wythe-county.html">Wythe</a> or <a href="tazewell-county.html">Tazewell</a> counties. Others arrived from the New River via what became <a href="giles-county.html">Giles</a> County in 1806, and were for a time under that county's jurisdiction. <br><br>
 
-The Assembly reorganized the territories of Giles, Wythe, and Tazewell into Bland County during the <a href="../civilwar.html">Civil War</a> in 1861, but the same land had already been home to communities and homesteads for many years by that time. Bland County's earlier records are thus scattered among the surviving records of those other counties, at their court houses or among other collections.<br><br>
+The Assembly reorganized the territories of Giles, Wythe, and Tazewell into Bland County during the <a href="../civilwar.html">Civil War</a> in 1861 (naming it after Richard Bland the Revolutionary), but the same land had already been home to communities and homesteads for many years by then. Bland County's earlier records are thus scattered among the surviving records of those other counties, at their court houses or among other collections.<br><br>
 
 A fire in 1888 destroyed much of Bland's early records from its 1861 creation through <a href="../reconstruction.html">Reconstruction</a>.<br><br>
 
@@ -42,6 +42,13 @@ Check back later for more information!
 <td><b><a href="http://indianvillage.org">Wolf Creek Indian Village Museum</a></b></td>
 
 <td>The official website of Bland County's Wolf Creek indian Village Museum.</td>
+
+</tr>
+<tr>
+
+<td><a href="https://blandcountyhistsoc.org/index.html">Bland County Historical Society</a></td>
+
+<td>The official site of the Bland County Historical Society.</td>
 
 </tr>
 </table>
