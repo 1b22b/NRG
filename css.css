@@ -900,3 +900,77 @@ html.dark .nrg-menu-panel a:focus-visible {
     padding-right: 0;
   }
 }
+
+
+/* ===== Subtle firelight on the brick background =====
+   Chosen from the preview: Intensity 38, Warmth 91, Flicker Speed 105.
+   Pure CSS on html::before and html::after, so dark mode's body::before
+   brick dimmer stays untouched. The brick image itself is unchanged. */
+
+html::before,
+html::after {
+  content: "";
+  position: fixed;
+  inset: -18%;
+  pointer-events: none;
+  z-index: -1;
+}
+
+html::before {
+  background:
+    radial-gradient(ellipse 55% 70% at 18% 88%, rgba(255, 118, 34, 0.95), rgba(235, 70, 12, 0.35) 42%, transparent 72%),
+    radial-gradient(ellipse 48% 62% at 84% 92%, rgba(255, 134, 46, 0.9), rgba(235, 70, 12, 0.28) 46%, transparent 74%);
+  mix-blend-mode: soft-light;
+  opacity: 0.476;
+  animation: nrg-hearth-a 5.05s ease-in-out infinite;
+}
+
+html::after {
+  background:
+    radial-gradient(ellipse 70% 55% at 50% 100%, rgba(255, 146, 62, 0.85), rgba(255, 118, 34, 0.25) 48%, transparent 76%),
+    radial-gradient(ellipse 40% 50% at 8% 60%, rgba(255, 118, 34, 0.55), transparent 70%),
+    radial-gradient(ellipse 40% 50% at 94% 55%, rgba(235, 70, 12, 0.5), transparent 70%);
+  mix-blend-mode: overlay;
+  opacity: 0.356;
+  animation: nrg-hearth-b 7.52s ease-in-out infinite;
+}
+
+/* Keep the page column above the glow. The outer panel is already opaque white. */
+body > center,
+body > table,
+.page-container {
+  position: relative;
+  z-index: 1;
+}
+
+@keyframes nrg-hearth-a {
+  0%   { filter: brightness(0.78); transform: translate3d(0, 0, 0) scale(1); }
+  18%  { filter: brightness(1.08); transform: translate3d(1.2%, -1.4%, 0) scale(1.035); }
+  37%  { filter: brightness(0.84); transform: translate3d(-0.8%, 0.6%, 0) scale(0.985); }
+  54%  { filter: brightness(1.02); transform: translate3d(0.6%, -0.8%, 0) scale(1.02); }
+  73%  { filter: brightness(0.74); transform: translate3d(-1.1%, 1.0%, 0) scale(1.01); }
+  100% { filter: brightness(0.78); transform: translate3d(0, 0, 0) scale(1); }
+}
+
+@keyframes nrg-hearth-b {
+  0%   { filter: brightness(0.86); transform: translate3d(0, 0, 0) scale(1.01); }
+  22%  { filter: brightness(0.70); transform: translate3d(-1.4%, 0.8%, 0) scale(0.98); }
+  41%  { filter: brightness(1.10); transform: translate3d(1.0%, -1.2%, 0) scale(1.04); }
+  63%  { filter: brightness(0.80); transform: translate3d(0.4%, 0.5%, 0) scale(1); }
+  81%  { filter: brightness(0.98); transform: translate3d(-0.6%, -0.4%, 0) scale(1.025); }
+  100% { filter: brightness(0.86); transform: translate3d(0, 0, 0) scale(1.01); }
+}
+
+/* Dark mode keeps its own body::before dimmer. These html layers sit behind it,
+   so the firelight is quieter in dark mode and the dimmer is unchanged. */
+html.dark::before,
+html.dark::after {
+  animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html::before,
+  html::after {
+    animation: none;
+  }
+}
