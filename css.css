@@ -532,11 +532,11 @@ table.page-container,
   box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
   border-radius: 4px;
   padding: 8px;
-  display: grid;
-  /* Use rem (root 16px), not em, because the site body font-size is 22px.
-     14em would be 308px and force 2 tall columns on desktop. */
-  grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
-  gap: 0 0.5rem;
+  /* Column order: links run down each column, then over to the next.
+     Use rem (root 16px), not em, because the site body font-size is 22px. */
+  display: block;
+  column-width: 12rem;
+  column-gap: 0.5rem;
   /* Internal scroll only as a last resort on wide screens. */
   max-height: min(70vh, 32rem);
   overflow-x: hidden;
@@ -545,6 +545,7 @@ table.page-container,
 }
 
 .nrg-menu-panel a {
+  break-inside: avoid;
   color: #ff0000;
   padding: 12px 16px;
   text-decoration: none;
@@ -665,7 +666,7 @@ a.nrg-donate-btn:focus {
     width: 100%;
     max-width: 100%;
     margin-top: 6px;
-    grid-template-columns: 1fr;
+    columns: 1;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
     /* Let the page scroll instead of a nested scroller on phones. */
     max-height: none;
