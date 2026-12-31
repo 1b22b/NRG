@@ -14,11 +14,16 @@
 .nrg-menu-panel {
   width: min(46rem, calc(100vw - 24px));
   max-width: calc(100vw - 24px);
+  display: block;
+  column-width: 12rem;
+  column-gap: 0.5rem;
 }
+.nrg-menu-panel a { break-inside: avoid; }
 @media (max-width: 600px) {
   .nrg-menu-panel {
     width: 100%;
     max-width: 100%;
+    columns: 1;
   }
 }
 </style>
