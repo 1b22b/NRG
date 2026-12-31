@@ -71,71 +71,6 @@
 	color: blue;
 	}
 
-	.dropdown {
-	position: relative;
-	display: inline-block;
-	}
-
-	.dropdown a {
-	color: white;
-	}
-
-	.dropbtn {
-	background-color: blue;
-	color: white;
-	padding: 12px 20px;
-	font-size: 16px;
-	border: none;
-	cursor: pointer;
-	border-radius: 4px;
-	}
-
-	.dropdown-content {
-	display: none;
-	position: absolute;
-	background-color: #f9f9f9;
-	min-width: 750px;
-	box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
-	z-index: 1;
-	border-radius: 4px;
-	padding: 8px 0;
-	columns: 3;
-	column-gap: 20px;
-	}
-
-	.dropdown-content a {
-	color: #ff0000;
-	padding: 12px 16px;
-	text-decoration: none;
-	display: block;
-	font-family: 'Garamond12R', 'Garamond', sans-serif;
-	break-inside: avoid;
-	}
-
-	.dropdown-content a:hover {
-	background-color: #f1f1f1;
-	}
-
-	.dropdown:hover .dropdown-content {
-	display: block;
-	}
-
-	.dropdown:hover .dropbtn {
-	background-color: #298bd9;
-	}
-
-	a.dropbtn,
-	a.dropbtn:hover,
-	html.dark a.dropbtn,
-	html.dark a.dropbtn:hover {
-		display: inline-block;
-		color: white;
-		text-decoration: none;
-		font-size: 16px;
-		font-family: sans-serif;
-		break-inside: avoid;
-	}
-
 	.column-image {
 
 	}
@@ -202,12 +137,6 @@ html.dark .familytable {
 html.dark a        { color: #ff7b6b; }
 html.dark a:hover  { color: #8fc4ff; }
 
-html.dark .dropbtn            { background-color: #1f4f8a; }
-html.dark .dropbtn a            { color: white; }
-html.dark .dropdown:hover .dropbtn { background-color: #2f6db5; }
-html.dark .dropdown-content   { background-color: #222; box-shadow: 0 8px 16px rgba(0,0,0,0.6); }
-html.dark .dropdown-content a { color: #ff7b6b; }
-html.dark .dropdown-content a:hover { background-color: #333; }
 
 /* Soften photos and scans slightly so they don't glare */
 html.dark img { filter: brightness(0.88); }
@@ -549,7 +478,7 @@ table.page-container,
 
 .nrg-menu {
   display: inline-block;
-  position: static; /* panel positions against .nrg-nav, not the button */
+  position: relative; /* opened list is centered on its own button */
   margin: 0;
 }
 
@@ -596,7 +525,8 @@ table.page-container,
   margin-top: 6px;
   z-index: 40;
   box-sizing: border-box;
-  width: min(46rem, 100%);
+  /* Sized against the viewport, not the button, since the list is positioned on the button. */
+  width: min(46rem, calc(100vw - 24px));
   max-width: calc(100vw - 24px);
   background-color: #f9f9f9;
   box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);

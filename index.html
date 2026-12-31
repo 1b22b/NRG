@@ -4,6 +4,24 @@
 	<link href="css.css" rel="stylesheet">
 	<link href="site-width.css" rel="stylesheet">
         <link href="nav-donate.css" rel="stylesheet">
+<style>
+/* Drop-down lists are centered under their own button. Kept here, after the
+   stylesheet links, so the menus stay right even if an older nav-donate.css
+   is still on the server. */
+.nrg-menu {
+  position: relative;
+}
+.nrg-menu-panel {
+  width: min(46rem, calc(100vw - 24px));
+  max-width: calc(100vw - 24px);
+}
+@media (max-width: 600px) {
+  .nrg-menu-panel {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+</style>
 	<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
 	<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
 	<link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
@@ -129,7 +147,7 @@ document.write(dayName[today.getDay()] + " " + monName[today.getMonth()] + " " +
 
 <hr>
 
-<nav class="nrg-nav" aria-label="Time period">
+<nav class="nrg-nav" aria-label="Time period and families">
   <details class="nrg-menu" name="nrg-nav">
     <summary><b>History by Time Period</b></summary>
     <div class="nrg-menu-panel">
@@ -149,7 +167,6 @@ document.write(dayName[today.getDay()] + " " + monName[today.getMonth()] + " " +
 
   <img src="images/snowflake.gif" height="20" alt="">
 
-<nav class="nrg-nav" aria-label="Families">
   <a class="nrg-nav-btn" href="families.html"><b>Pioneer Family Database</b></a>
 </nav>
 
@@ -284,7 +301,6 @@ html.dark .nrg-county-label { fill: #e8e2d6; stroke: #1c1c1e; }
 html.dark .nrg-river-label { fill: #9cc4ff; stroke: #1c1c1e; }
 html.dark .nrg-leader { stroke: #e8e2d6; }
 html.dark .nrg-leader-dot { fill: #e8e2d6; }
-html.dark 
 html.dark .nrg-county-map-legend .sw-river { background: #6ea8ff; }
 html.dark .nrg-county-map-legend .sw-state { background: #e0a45a; }
 
@@ -493,6 +509,7 @@ The inaugural edition of the <i>Johnston House Quarterly</i> is out. This is a q
 </div>
 </div>
 
+<nav class="nrg-nav" aria-label="Counties">
   <details class="nrg-menu" name="nrg-nav">
     <summary><b>Select a County</b></summary>
     <div class="nrg-menu-panel">
@@ -616,5 +633,39 @@ Board of Directors, Giles County Historical Society.
 </center>
 
 <br><br>
+<script>
+/* Keep an opened drop-down list on screen. Each list is centered under its
+   own button; if that would push it past the left or right edge of the
+   window (the county list sits in the right-hand column), shift it back in. */
+(function () {
+  var GAP = 12;
+  function fit(menu) {
+    var panel = menu.querySelector('.nrg-menu-panel');
+    if (!panel) return;
+    panel.style.left = '';
+    panel.style.right = '';
+    panel.style.transform = '';
+    if (!menu.open || getComputedStyle(panel).position !== 'absolute') return;
+    var vw = document.documentElement.clientWidth;
+    var r = panel.getBoundingClientRect();
+    var shift = 0;
+    if (r.right > vw - GAP) shift = (vw - GAP) - r.right;
+    if (r.left + shift < GAP) shift = GAP - r.left;
+    if (shift) {
+      panel.style.left = 'calc(50% + ' + Math.round(shift) + 'px)';
+    }
+  }
+  function fitAll() {
+    var menus = document.querySelectorAll('details.nrg-menu');
+    for (var i = 0; i < menus.length; i++) fit(menus[i]);
+  }
+  document.addEventListener('toggle', function (e) {
+    if (e.target && e.target.classList && e.target.classList.contains('nrg-menu')) fit(e.target);
+  }, true);
+  window.addEventListener('resize', fitAll);
+  window.addEventListener('load', fitAll);
+})();
+</script>
+
 </body>
 </html>
