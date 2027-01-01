@@ -3,7 +3,7 @@ Year: 2001
 Slug: pipe-bowl
 Page Title: Notes from 'Pipe Bowl Mean Dates'
 Subtitle: by Seth Mallios of the Jamestown Rediscovery, in the *Archaeological Society of Virginia Quarterly Bulletin* 56, 3 (Sep. 2001), 115-120.
-Description: 
+Description: Brief notes on an essay on dating clay pipe bowls, published in the September 2001 edition of the Archeological Society of Virginia's Quarterly Bulletin.
 Format: html
 ---
 This paper describes a novel chronological method using a combination of various other forms of dating, and testing native white ball-clay pipes.<br><br>
