@@ -10,6 +10,7 @@ Reads:
     templates/note_page.html      constant page frame (head, header, footer)
     templates/notes_index.html    constant notes.html frame
     content/legacy_notes.json     rows already on the live notes.html
+                                  (refreshed from <output>/notes.html before each build)
     content/notes/<slug>.txt      one file per managed note
     nrg_builder.json              optional saved output folder
 
@@ -542,6 +543,80 @@ def collect_rows(notes, warnings):
     return rows, managed
 
 
+_INDEX_ROW_RE = re.compile(
+    r"<tr[^>]*>\s*<td[^>]*>(.*?)</td>\s*<td[^>]*>(.*?)</td>\s*<td[^>]*>(.*?)</td>\s*</tr>",
+    re.S | re.I)
+LEGACY_BACKUP_PATH = os.path.join(BASE_DIR, "content", "legacy_notes.backup.json")
+
+
+def read_index_rows(index_path):
+    """Return the data rows of an existing notes.html (header row skipped)."""
+    text = _read(index_path)
+    rows = []
+    for m in _INDEX_ROW_RE.finditer(text):
+        year, title_html, desc_html = (g.strip() for g in m.groups())
+        if re.search(r"<b>\s*Year\s*</b>", year, re.I):
+            continue
+        hm = re.search(r'href\s*=\s*"([^"]+)"', title_html)
+        rows.append({
+            "year": html.unescape(year),
+            "title_html": title_html,
+            "description_html": desc_html,
+            "href": hm.group(1) if hm else None,
+        })
+    return rows
+
+
+def sync_legacy_from_index(out_dir, managed, warnings):
+    """Copy hand edits in the live notes.html into content/legacy_notes.json.
+
+    Every row on notes.html that is not a managed note becomes a legacy row,
+    so a build keeps hand edits instead of reverting them. The previous
+    legacy file is saved as content/legacy_notes.backup.json when it changes.
+    Rows for managed notes still come from content/notes/*.txt; a hand edit
+    to one of those rows is reported as a warning.
+    """
+    index_path = os.path.join(out_dir, "notes.html")
+    if not os.path.exists(index_path):
+        return 0
+    try:
+        rows = read_index_rows(index_path)
+    except (OSError, UnicodeDecodeError) as exc:
+        warnings.append("Could not read notes.html to save hand edits: %s" % exc)
+        return 0
+    if not rows:
+        warnings.append("notes.html has no table rows; legacy_notes.json left as it was.")
+        return 0
+    old = load_legacy_rows()
+    managed_by_href = dict(("notes/%s.html" % n["slug"], n) for n in managed if n.get("slug"))
+    old_by_href = dict((r.get("href"), r) for r in old if r.get("href"))
+    legacy = []
+    for r in rows:
+        note = managed_by_href.get(r["href"])
+        if note is not None:
+            want = managed_row(note)
+            if (r["title_html"] != want["title_html"]
+                    or r["description_html"] != want["description_html"]
+                    or r["year"] != want["year"]):
+                warnings.append("notes.html row for %s was edited by hand; it is rebuilt "
+                                "from its note file, so make that change in the editor."
+                                % r["href"])
+            continue
+        prev = old_by_href.get(r["href"])
+        if prev and prev.get("blank_before"):
+            r["blank_before"] = True
+        legacy.append(r)
+    if legacy == old:
+        return len(legacy)
+    if not legacy and old:
+        warnings.append("notes.html has no hand-made rows; legacy_notes.json left as it was.")
+        return len(old)
+    if os.path.exists(LEGACY_PATH):
+        _write(LEGACY_BACKUP_PATH, _read(LEGACY_PATH))
+    _write(LEGACY_PATH, json.dumps(legacy, indent=2, ensure_ascii=False) + "\n")
+    return len(legacy)
+
+
 def render_index(rows):
     tpl = _read(INDEX_TEMPLATE)
     parts = []
@@ -568,6 +643,10 @@ def build(output=None):
     written_targets = {}
 
     notes = load_all_notes("notes")
+    _, managed = collect_rows(notes, [])
+    if managed:
+        # Keep hand edits made directly in notes.html (see sync_legacy_from_index).
+        sync_legacy_from_index(out_dir, managed, warnings)
     rows, managed = collect_rows(notes, warnings)
 
     for cat in CATEGORY_KEYS:

@@ -59,6 +59,13 @@ it uses `family/` instead.
   managed note in `content/notes/`. It combines the existing rows saved in
   `content/legacy_notes.json` with the managed notes, sorted by year, and a
   managed note replaces the old row for the same page.
+- Before each build, the builder reads the current `notes.html` in the output
+  folder and copies every row that is not a managed note into
+  `content/legacy_notes.json`. Hand edits to those rows (new rows, reworded
+  descriptions, deleted rows) are kept instead of reverted. The previous file is
+  saved as `content/legacy_notes.backup.json` whenever it changes. Rows for
+  managed notes still come from their `.txt` files; if one was edited by hand,
+  the build shows a warning so you can make the change in the editor.
 - `families.html`, `counties.html` and `index.html` are **not** changed. They
   are hand-arranged (columns, unlinked surnames, section text), so add links to
   new family, article or county pages there yourself.

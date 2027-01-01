@@ -2,3 +2,4 @@ nrg_builder.json
 __pycache__/
 *.pyc
 site/
+content/legacy_notes.backup.json
