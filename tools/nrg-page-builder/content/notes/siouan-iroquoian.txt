@@ -1,0 +1,9 @@
+Title: "Siouan and Iroquoian"
+Year: 1931
+Slug: siouan-iroquoian
+Page Title: Notes on 'Siouan and Iroquoian'
+Subtitle: by Louis Allen, *International Journal of American Linguistics* (1931), 185-193.
+Description: Notes taken from an essay on the Siouan and Iroquoian languages by Louis Allen.
+---
+Text.
+

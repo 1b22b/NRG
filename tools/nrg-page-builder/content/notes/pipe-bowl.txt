@@ -1,0 +1,20 @@
+Title: "Pipe Bowl Mean Dates"
+Year: 2001
+Slug: pipe-bowl
+Page Title: Notes from 'Pipe Bowl Mean Dates'
+Subtitle: by Seth Mallios of the Jamestown Rediscovery, in the *Archaeological Society of Virginia Quarterly Bulletin* 56, 3 (Sep. 2001), 115-120.
+Description: 
+Format: html
+---
+This paper describes a novel chronological method using a combination of various other forms of dating, and testing native white ball-clay pipes.<br><br>
+
+Method:<br><br>
+
+1) Identify and assign each artifact to a typology.<br>
+2) Take the number of each type.<br>
+3) Multiply the number of each type by the mid-point year in the type’s estimated date range.<br>
+4) Divide the total of all midpoint years by the total number of sampled artifacts.<br><br>
+
+The resulting average can then be used to more precisely date the site from which they came, and simplify that date to a single year. Basically this is a way of taking a date range for recovered artifacts and reducing it to a single estimated year, weighted towards the midpoint of the range representing the greater number of artifacts.<br><br>
+
+Used to place Jamestown colonists at the Sandys Site circa 1625–1650. [118]
