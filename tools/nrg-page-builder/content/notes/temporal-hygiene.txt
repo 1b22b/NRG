@@ -1,0 +1,24 @@
+Title: “Temporal Hygiene: Problems in Cultural Chronology of the Late Prehistoric Period of the Middle Ohio River Valley”
+Year: 2012
+Slug: temporal-hygiene
+Page Title: Notes from 'Temporal Hygiene'
+Subtitle: by Kevin C. Nolan, *Southeastern Archaeology* 31, 2 (Winter 2012), 185–206.
+Description: Nolan urges caution and careful re-examination of existing dating methods and paradigms.
+---
+“Recently, many scholars have begun the process of sifting through the massive databases compiled since the advent of radiocarbon dating to effectively winnow the chaff from the seed and place our temporal reconstructions on more objective footing.…One common result from these efforts is the realization that most dates are invalid or at least irrelevant for the stated analytical aims (i.e., for reconstructing occupation timing), and many “well-known” sites and sequences are essentially undated.…Cleaning up our temporal databases yields refined reconstructions and pointedly highlights temporal gaps in occupational or regional chronologies that need to be addressed.” [185]
+
+One of the key phrases here is “temporal gaps in occupational or regional chronologies.” What is a “gap,” in this sense? It is a period of real or imagined time for which there are no associated archaeological artifacts or data. On a timeline, it is essentially empty space where cultures almost seem to blink out and back into existence centuries or even millennia later, as if they had experienced no change whatsoever during the intervening time which is supposed to have elapsed.
+
+“There has been a tendency..to reject the more recent tail of the date distributions.” [185]
+
+“There is no objective reason to prefer older dates to younger dates.” [185]
+
+“Most of the wood samples are not identified to species, and sample size and composition are rarely reported. Thus we have very good reason to view the older age estimates with suspicion, due to the potential for old-wood bias. Large chunks of wood will include several rings and, especially when used in mixed samples, will b e averages of multiple growth periods.…The younger layers on the exterior00having the most proximate relationship to the cut date—have little chance of surviving intense burning.” [185–186]
+
+“The practice of picking the “best” date out of a range based on preconceived notions of phase ages permeates many of the established spatio-temporal classificatory constructs in wide use.” [186]
+
+“This revision of Fort Ancient chronology implies very rapid change in the styles of regional cultural traditions.” [199]
+
+“Within the prevailing typological mindset, any dates that deviated from the accepted chronology were discarded and therefore did not contribute to the resulting narratives.” [200]
+
+“There is an imminent and pressing need to rigorously clean and recalibrate our radiocarbon databases. The current proliferation of dates provides a false sense of security of knowledge.” [201]
