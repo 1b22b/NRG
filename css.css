@@ -8,9 +8,12 @@
 	align-items: center;
 	justify-content: center;
 	font-size: 22px;
-	background-image: url('images/winter.webp');
+	background-image: url('images/winter-mountain.webp');
 	background-attachment: fixed;
-        background-size: cover;
+	background-size: cover;
+	/* Keep the mountaintop at the top of the window. */
+	background-position: center top;
+	background-color: #e9ebee;
 	}
 
 	h1 {
