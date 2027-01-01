@@ -1,0 +1,19 @@
+{
+  "name": "nrg-search",
+  "version": "2.0.0",
+  "description": "Fuzzy, variant-tolerant site search for NewRiverGenealogy.org",
+  "main": "app.js",
+  "private": true,
+  "scripts": {
+    "start": "node app.js",
+    "test": "node test-search.js"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "dependencies": {
+    "cheerio": "1.0.0-rc.12",
+    "express": "4.21.2",
+    "minisearch": "5.1.0"
+  }
+}

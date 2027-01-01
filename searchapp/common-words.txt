@@ -1,0 +1,310 @@
+# Ordinary English words, used to keep phonetic and typo matching from treating
+# everyday words as alternate spellings of names. One space-separated list.
+# Generated from words on newrivergenealogy.org that usually appear in lowercase.
+abandon abandoned abducted abduction able aboard aboord about above absence absent absolutely 
+abundance abuses academic accelerated accept accepted access accessed accident accompanied 
+accompany accompanying accomplished accordance according accordingly account accounted accounts 
+accumulated accurate accusations accused accustomed acquired acre acres across act acted acting 
+action actions active activities activity actual actually adding additional address addressed 
+adjacent adjoining adjourned administration administrative admitted adopted adult advance advanced 
+advances advancing advantage adventure adventured advice advised affairs affected affirm 
+affirmation afford aforesaid afraid after aftermath afternoon afterward afterwards again againe 
+against age aged agent agents ago agree agreeable agreed agreement agreements agricultural ahead 
+air alarm alchemy aldermen aligned alignments alike alive all alleged allegedly allegiance alliance 
+allied allow allowed allowing allows almost alone along alongside alongst already also alterations 
+although altogether alwayes always ambergris ambush among amongst amount amounting amounts ancestor 
+ancestors ancestral ancestry anchor and angry animals announced annual anonymous another answer 
+answered anthropologists anticipating any anyone anything anytime anyway anywhere apparent 
+apparently appear appearance appeared appearing appears applied appoint appointed appointment 
+approach approaching appropriated approval approved archaeological archaeologist archaeologists 
+archive are area areas argue argued argues argument arguments arise aristocratic arived arm armed 
+arms army arose around arranged arrangement arrested arrival arrivall arrivals arrive arrived 
+arriving arrows article articles artifacts artificially arts ascended ascertain ashore aside ask 
+asked asking aspects assault assaulted assemble assembled assembling asserting assign assigned 
+assist assistance assisted assisting associate associated assumed assuming astronomical atlatl att 
+attack attacked attacking attacks attained attempt attempted attempting attempts attend attended 
+attending attention attested attire attracted attributed attyred audiences authentic authenticity 
+author authorities authority available average avoid avoided awarded aware away axe back backe bad 
+bag baked ball band bands bandwidth bank baptized bare barell barge bark barren base baseball based 
+basic battles beads beans bear beare bearer bearing bears beat beautiful became because become 
+becoming bed bee been beene before began begin beginning beginnings begins begun behalf behind 
+being belief believe believed bells belonged belonging below benefit beset beside besides best 
+bestowed better between betweene beyond bigger biggest bignesse bill bills biographical birth bit 
+blacksmith blank block blood bloodshed blow board boast bodies body boiled bond bonds book boom 
+boord boorded border bordering borders bore born borne borrowed both bottome bottoms bought bound 
+boundaries boundary bounded bout bowls boy boys brackets branch brave bread break breake breakfast 
+breaking breaks brick brief briefly bring bringing broad broader broadly broke broken brother 
+brothers brought build builders building buildings built burgess burial burials buried burne burned 
+burning business businesse but buy cabin cabins calendar call calld called calling calls came 
+campaign campaigning campaigns camped campus can candidate cannot canoe canoes cant capital capitol 
+captained captains captive captives captivity capture captured capturing care career carried carry 
+carryed carrying carved case cases cash cast cataclysm categories category cattle caught cause 
+caused causes causing celebration census center centered centers centralized cents centuries 
+century ceremonial ceremony certain certaine certainly challenge challenged chance changed changes 
+changing channel chapter chapters character charge charged charges charters check checked chief 
+chiefdoms chiefly chiefs child children chimney chimneys choice choose chronological churches circa 
+circular circulated circulating circumstances cited cities citing citizen citizens civilization 
+claim claimed claiming claims clans clarification class classical clear cleare cleared clearly 
+clergy clock clocke close closed closely closer closest clothes clothing club clue coal coastal 
+coasting coat cognates coincidence coins collapse colleagues collected colonial colonist colonists 
+colonization colonize colony colonys colours com combat combination combined come comely comes 
+coming command commanded commander commanding commands commenced commentary commerce commercial 
+comming commission commissioned commissioners commissions commit committed commodious common 
+commoners commonly communities community companie companies companion companions comparable 
+compared compelled compensation competition compiled complained complaining complaint complaints 
+complete completed completely complexes complicated component composed conceived conception 
+concerning conclude concluded conclusion concrete condemned condition conditions conduct conducted 
+conference conferred confidence confined confirmed confirming conflict conflicts confluence conform 
+confrontation confused confusion congregation connected connection connections conquered conquering 
+conquest conquests consent consequential consequently consider considerable considerably 
+consideration considered considering consisted consistent consistently consisting consonants 
+constant constantly constitution construct constructed construction consumed contact contacts 
+contained containing contains contemporary content contented contested context continuall 
+continually continue continued continues continuing continuity continuously continuum contract 
+contracts contrary contrast contributed contributing contribution control controlled controversial 
+controversies convened convenient convention conventions conversation convince convinced copies 
+copy core corn corne corner corporate correct corrected cost costs could councilor councilors 
+countenance counties country couple course court courteous courtesie courts cousin cousins cover 
+covered covering cows crater create created creating creation credible credit credited crept cried 
+critical crop crops cross crossed crossing crossroads crown cruel crying culminating cultivation 
+cultural culturally culture cultures curious current custom customs cut cutting cycles daily damage 
+damaged dancing danger dangerous dangerously dangers dark dashed data date dated dates dating 
+daughter daughters dawn day dayes days dead deal death deaths debate debated debates debt decade 
+decades decided decision decisions declaration declared declined dedicated deed deeded deep deepe 
+deeper deeply defeat defeated defected defend defended defending defense defensive defensives 
+defined defining deg degree degrees delegate delicate delightful deliver delivered demand demanded 
+denounced depart departed departure depend depicting deposited depredations depth deputy derives 
+des descend descendant descendants descended descending descent describe described describes 
+describing descriptions desert deserted designated designed desire desired despite destination 
+destroy destroyd destroyed destruction detachment detail detailed details detected determination 
+determine determined devastated developed developing development developments devolved devout 
+diagnostic dialect dialects dialogue dialogues diameter did die died diets difference differences 
+different differing difficult difficulties difficulty digital direct directed direction directly 
+dirt disbanded discharge discharged discontinuity discouraged discourse discover discoverd 
+discovered discoverer discovering discussed discussing discussion dismissed dispersal dispersed 
+display dispute disputed disputes dissolved distance distances distant distinct distinction 
+distinctive distinguished distributed distribution distributions district distrust divergent divers 
+divide divided divides dividing division doctor document documentation documented documents doe 
+does dog doing dollars domain domains domestic dominant dominated done dont door double doubt 
+doubtless down downe downstream dozen drafted drained dramatic draw drawing drawn dream dress 
+dressed drew drive driven driveway driving dropped drove drowned dry due during durst duties duty 
+dwell dwelling dwelt dying each eares earlier earliest early earthen earthwork ease easily eastward 
+easy eat eate eating economic edge edition eds educated education educational effect effecting 
+effectively effigy effort efforts eight eighteen eighty either elaborate elder elderly eldest 
+elected election elections eleven elk ell else elsewhere email emerge emerged emerging emigrated 
+eminent employ employed empties empty emptying encamped enclosed enclosing enclosures encountered 
+encourage encouraged encouragement encouraging end ended endless ends enemies enemy energy enforced 
+enforcement engaged engraver enjoy enlisted enormous enough enraged ensign ensued ensuing enter 
+entered entering entertaind entertained entertainment entertainments entire entirely entirety 
+entitled entrance entred environmental episode equal equally equivalent era eras erected error 
+errors escalated escalating escape escaped escaping escort esoteric especially espyed essay 
+essentially establish established establishing estate estimated estimates etc etymology evaded eve 
+even evening event events eventually ever every everyone everything evidence evidenced evidently 
+exact exactly examination example examples exceeding exceedingly except exceptions excerpt exchange 
+exchanged exchanges exclusively excursion excuse executed execution executive exist existed 
+existence existing exists expand expanded expansion expansions expect expected expeditions expense 
+experience experiences experiencing expired explain explained explaining explains explanation 
+explicit exploration explorations explore explored explorer explorers exploring exposed expressed 
+expression extend extended extending extends extension extensive extent exterior extra extracted 
+extraordinary extreme extremity eyes eyther fabricated face faced faces facilities fact faction 
+factions factors factory failed failing fair faire faithful faithfully fall fallen falling false 
+familiar families family familys famous fancy far farre farther fashion fast fat fate father 
+fathered fathers favor favored favorite fear feare feather feature features feed feel feelings feet 
+fell fellow felt fence fertil fertile few fewer fiduciary field fields fifteen fifteenth fifth 
+fiftie fifty fight fighter fighting figure figures file filled final finally financial find finding 
+fine finger finished fire firearms fired fires firing firm first firstt fish fit five flag flagship 
+fled flee fleeing fleets flesh flooding floor flour flow flowing flows flye flying fold follow 
+followed following follows food foods foot foote footnote for forbidden force forced forces forcing 
+foremost forest forests forever forgeries forgers forgery forging forks form formal formation 
+formative forme formed former formerly forming forms forth fortie fortifications fortified forts 
+forty forward foster fought found founded founder founders founding four foure fourescore fourteen 
+fourth frame frameworks fraudulent free freedom frequent frequented frequently fresh friend 
+friendly friends friendship from front frontier frontiersmen fruitfull full fully functions funded 
+funds fur furnished further future gain gaine gained gainst game games garrison gate gateway gather 
+gathered gathering gave genealogical genealogist genealogy generally generation generations 
+generous geographical geography geologists geometries get gett getting giant gifts gigantic girl 
+girls give given gives giving glaciers glad global goe goeing goes going gone good goodly goods got 
+gotten govern governance governed governing government governors governorship graciously graduate 
+grand grandchildren granddaughter grandfather grandparents grandson grant granted granting 
+grassland grave great greater greatest greatly grew ground group groups grow growing grown growth 
+guides gully gun gunn guns had half halfe hand handful handled hands hang hanged hanging hapned 
+happen happened happily happy harboured hard hardly harvest has hatchet hath have haveing having 
+head headright headrights heads headwaters health heapes hear heard heare hearing heart heartland 
+hearts heat heavily hee height held help helped helping hence her here hereafter hereby herein 
+hereinbefore hereof heresy heretofore hereunto herself hid hidden hide hiding high higher highest 
+highly hilltop hilltops him himself himselfe hint hired his historian historians historic 
+historical historically histories hitherto hold holding holes homeland homelands homes homestead 
+homesteads honest honor honored honour honourable hoop hopes horizon hornes horse horsemen horses 
+host hostage hosted hostile hostilities hot hour houre hours household households houses how 
+however howses http https humble hundred hundreds hung hunger hungry hunt hunted hunters hunting 
+hurricane husband ice idea ideas identical identifiable identified identifies identify identifying 
+identity ignorant ill illegal illegally illness immediate immediately immigrant immigrants 
+immigration impact impacted imperial implemented implies implying importance important imported 
+impose imposed impossible impressive inches incident incidents include included includes including 
+incoming incomplete increase increased increasing increasingly indeed indenture indentured 
+indentures independence independent indicate indicated indicates indications individual individuals 
+induced industry infant inferior influence influenced influences influential info inform 
+information informed inhabit inhabitance inhabited inherited initial initially injuries injury 
+inland inquire inside insisted inspired instance instances instantly instead instructed instructing 
+instructions insurrectionists intact intellectual intelligence intend intended intending intention 
+intentionally interactions interchangeably interest interested interesting interests interior 
+internal interpretation interpreted interrupted intervening into introduce introduced introducing 
+introduction invade invading invasion investigate investigation investment investor investors 
+invited involved involving iron irregular isolated isolation issue issued issues items its itself 
+join joined joining joint jorny journey journied journy joy joyfully judges jumped jurisdiction 
+jury just justice keep keepe keeping kept key kill killd killed killing kind kinde kindly kinds 
+kingdom knew knife knit knives know knowing knowledge known knowne labor laborers labour laden laid 
+land landed landing landscapes language languages large largely larger largest lariat last lasted 
+lasting late lately later latest latter launched law lawful laws lawyer lay layd layout lead leader 
+leaders leadership leading leads leaping learn learned learning least leave leaving lecture led 
+left legal legally legislation legislative length less lesse lesser let lett letter level leveled 
+levell levels libel libels license lie lien lies life lifestyles light like likely likewise limit 
+limited line lineages lines linguist linguistic linguists links list listed listing lists literally 
+literary literature little live lived lives living loads local located location locations log lone 
+long longer longtime look looked looking loop lore lose losing loss losses lost lots love loved 
+lovely loving low loyal loyalist loyalists lunar lye lyeth lying made magician magistrate 
+magnificent main mainland maintain maintained maintaining majesty majestys majority make makes 
+making mammoths man managed manned manner manners mans mansion manuscript manuscripts many map maps 
+marauding marchd marched marching margin mariners mark marke marked marker markers marks marriages 
+married marry marrying martial massive match material materials maternal matter maximum may mayor 
+mean meane meanes meaning means meant meantime meanwhile measured measurement measures meat medical 
+medieval mee meet meete meeting meetings melting member members memoirs memories memory men mens 
+mention mentiond mentioned mentioning mentions merchant merely merged message met metaphysical 
+method mett mid midst might mighty migrants migrated migrating migration migrations migratory mile 
+miles military militia militias mining minister minor minutes mirrored miscellaneous mischief 
+missions mistake mistakes mixed model models modern monarchy money mongst month monthly months 
+monumental more moreover morning mosquitoes most mostly mother mothers mounds mountainous mountains 
+mounted mouth move moved movement movements moving much multi multicultural multiple murder 
+murdered murders muskets must muster mustered mutual myself mysterious myth myths naked namd name 
+named namely names naming narrative narrow native natives natural naturally nature naval navy near 
+nearby neare nearer nearly neatly necessarie necessaries necessary need needed needs neere 
+negotiations negro negroes neighbor neighborhood neighboring neighbors neither nephew network 
+networks never nevertheless newcomers newes newly news next neyther nigh night nights nine 
+nineteenth nobility noble nobles noe nomadic non none nonetheless nor northward northwestern not 
+notable notably note noted nothing noting notorious notwithstanding now number numbered numbers 
+numerous oak oaks oath oaths obedient objects obliged obscure observe observed observing obtain 
+obtained obtaining obvious occasion occasions occupation occupied occupying occur occurred oclock 
+off offend offensive offer offered offering officer officers official officially officials often 
+oftener old older oldest omen once one onely ones ongoing only onto open opened opening operated 
+operating operation operations opinion opinions opportunities opportunity opposite oral order 
+ordered orders ore org organization organize organized oriented origin original originally 
+originated originating origins ostensibly other others otherwise our ours ourselves out outbreak 
+outbuildings outrages outright outside outward oval over overall overlooking oversaw overtaken own 
+owne owned owner owning paces packs page pages paid painted pair palace palisade palisades paper 
+parallel paramount parcel parents parish part parted partially participate participated particular 
+particularly particulars parties partitioning partner partners partnership parts party pass 
+passable passage passages passe passeable passed passing past pastimes patent patented paternal 
+path patriarch patriot patriotic patriots pattern patterns pay payable payment payments peace 
+peaceful peacefully peak penned pension people peoples per perceived percent perfect perfectly 
+performed perhaps period perished permanent permanently permission permissions permit permitted 
+personal personally perspective persuaded perswaded petition petitioned petty pgs phase phenomenon 
+philosopher philosophy photo photos physical picture piece pieces piedmont piled pioneer pioneered 
+pioneering pipe pipes pirate pirates pitcher place placed places plain plan planned planning plans 
+plant planted planters planting plants play played player players playing pleased pledge plentifull 
+plenty plot plots plunder pointed points poles policies policy political politics poll poor popular 
+populated population populations populous portion position positions possess possessd possessed 
+possession possibilities possibility possible possibly post postcards posted pot potatoes potential 
+potentially pottery pound pounds powder power powerful practically practice practiced practices 
+praise pre preacher preceded preceding precise predecessors preferred prehistoric premises 
+preparation prepare prepared preparing presence present presented presently preservation preserve 
+preserved presided presses pressure presumably pretext prevent prevented previous previously 
+priests primarily primary principal principally print printed printer prior prisoner prisoners 
+private privately privileges probable probably probated problem problems proceed proceeded proceeds 
+process produced producing production profession professional profit profitable profits profitts 
+progress prohibited project projected prominent promise promised promises promising promote 
+promoted proper properties property proposal proposed proprietor protect protected protection 
+protested protohistoric prove proved proven provide provided provides provision provisions 
+proximity prudent public publication publications publicly publish published pulled punish purchase 
+purchased purchasing purportedly purpose purposes pursued pursuing pursuit push pushed put putting 
+quantitie quantities quarter quartered quarters question questions quick quickly quiet quit quite 
+quoted quoting race radical raiding raids rain raine raise raised raising rally ran range ranging 
+rank ranks ranne ransacked ransomed rapidly rare rarely rate rather ravine reach reached reaching 
+read readers readie reading reads ready real reality realized really rear reason reasonable 
+reasoning reasons rebel rebellious rebuilding recalled receive received receiving recent recently 
+receved recognize recognized recommended reconstructed record recorded records recovered 
+rectangular redirect rediscovered redrawing refer reference referenced references referred 
+referring refers reflect reflects refuge refugees refused refusing regarded regarding regiments 
+region regional regions regular regularity regularly rejected relate related relates relating 
+relation relations relationship relationships relative relatively relatives relaxed released 
+relevant reliably relied relief relieve religion religious relocate relocated relocating relocation 
+reluctant remain remainder remained remaining remains remarkable remarried remember remembered 
+remote removed renew renounce reorganized repair repeal repeat repeated repeatedly replace replaced 
+replied reployed reply report reported repository represent representative representatives 
+represented representing represents reputation reputed request requested requesting require 
+required rescue research researchers resemblance resembled reserved reside resided residence 
+residences resident residents residing resignation resigned resist resistance resisting resolutions 
+resolve resolved resolves resources respect respected respective respectively respects respond 
+responded response responsibilities responsibility responsible rest rested resting restoration 
+restored result resulted resulting results resume resumed retain retained retire retired retreat 
+retreated return returne returned returning reveal revealed revenge revenue reviewed revival reward 
+ridges riding rifle rifled right rights ring ripe rise rising rival rivals roads rogue role room 
+rooms rose roughly round rounded route routes royal royalist rule ruled rulers ruling runes runne 
+runnes running runs rural rushed sacred safe safely safety sagas said sail sailed sailing sailors 
+sales salt same sat satisfied save saving saw say saying sayle sayled sayles says scale scalped 
+scarce scattered scene schemes scholar scholars school schools sciences score scouts scribes search 
+searched season seasons seat seated second secret secretary secretly section sections secure see 
+seeing seek seeke seeking seem seeme seemed seeming seemingly seems seen seene seized selected self 
+selfe sell selling selves semi send sending senior sense sensed sent sentence sentenced sentiment 
+sentiments separate separated sequel sequence series serious servant servants serve served service 
+services serving servitude session set sett setting settle settled settlement settler settlers 
+settling seven seventeen seventh seventy several severall severe severely shall shape shaped shapes 
+share shared shares sharing shatter she shed shee shelf shell sheriff shew shewed shift shifts 
+shillings ship shippe shipped shippes shipping ships short shorter shortly shot should shoulder 
+shoulders show showed showing shown shows sic sick side sided sides sight sighting signals signed 
+signes significant significantly signifies signifying signs silence silk similar similarity 
+similarly simple simply simultaneously since single sister sites sitting situ situate situated 
+situation six sixe sixteen sixty size sizes sketch skilfull skills skins slave slaves slew slight 
+slightly slip small smaller smoke soapstone social societies sociopolitical soe soil sold soldier 
+soldiers solstice some someone something sometime sometimes somewhat somewhere son sons soon sort 
+sought sound sounds source sources southeastern southernmost southward sowe space spake spanning 
+sparse speak speakers speaking spear special species specific specifically speculation speculative 
+speech speed spelled spelling spellings spent spite split spoke spoken sponsored spot spoyle sprang 
+sprawling spread spreading square squash stage stake stamp stand standard standing stands start 
+started stated stately statement stating stationed statistics statue stature status stay stayed 
+staying steadily stealing steep stems step sterling still stock stockade stone stones stood stop 
+stopped stopping store stored storehouse stories storm straight strange stream streams streets 
+strength stretching strike striking stripped strong strongly struck structure structures studied 
+study style subject subjected subjugate submerged submission submit submitted subpoena subscribe 
+subsequent subsequently substance substantial substantially succeeded success successes successful 
+successfully successive such sudden suddenly suffer suffered suffering sufficient sufficiently 
+suggest suggested suggesting suggestive suggests suit summarizes summer summoned summons sundry 
+sunken sunrise supplement supplied supplies supplying support supported supporting suppose supposed 
+supposedly supposing suppressed sure surname surnames surprise surprised surprising surrender 
+surrounded surrounding survey surveyed surveying surveyor surveyors survival survive survived 
+survives surviving survivors suspected sweet swelling swift sword symbolism system systems table 
+take taken takes taking tales tannery taste taught tax taxes teacher team teams technique 
+techniques tedious telephones tell telling temperate temporarily temporary ten tend tended tenn 
+tenne tensions tentatively tenths term termed terms terrible territorial territories territory 
+testament testifies testify testimony text texts than thanks that the their theire them themes 
+themselves then thence theories there thereabouts thereafter thereby therefore therein thereof 
+thereon thereunto thereupon these they thick thing things think thinke thinking thire thirteen 
+thirteenth thirtie thirtieth thirty this thither tho thoroughly those thou though thought thousand 
+thousands threat threatened three threw throne through throughout thus tide tied till timber time 
+times title titular tobacco tobaco today together token told tombstone tongue too took tooke tool 
+top tops tories total totally touch touched touching tould toward towards town towns track tract 
+tracts trade traded trader traders trading tradition traditional traditionally traditions traffic 
+tragedy traits transcribed transcription transcriptions transferred transformation transformed 
+transition translated translations transport transportation transported transporting travel 
+traveled travelers traveling travell travelled treasurer treasurers treasury tree trees tremendous 
+trial tribal tribe tribes tributaries tributary tribute tried trip troops tropical trouble 
+troublesome truck true truly truth try trying tumultuous turn turned turning twelve twentie 
+twentieth twenty twice two type typical typically ultimately unable uncertain uncle unclear uncover 
+undated under underlying understand understanding understood undertaken undiscovered undoubtedly 
+unexpected unfolded unfortunately uniform unique unit universal unknown unlawfully unless unlikely 
+unmarked unnamed unprecedented unsubscribe until untill unto unusual unusually update upon upper 
+uprising uprisings upstream upwards urged use used useful uses using usual usually utmost valleys 
+valuable valuation value variant varied varieties variety various vary vast versa version 
+vertically very veteran via vicinity victim victory view viewed village villagers villages vines 
+violence violent violently virtually virtue visit visited visiting vital viz void voluntarily 
+volunteers vote voted votes voting vowel voyage voyages waded wait waiting wake walk wall walls 
+want wanted warfare warlike warn warning warr warrant warrior warriors wars was washed watch 
+watched watching water watershed watersheds waves way ways wealth wealthy weapons weare wearing 
+weary webmaster website wee weeds week weekly weighed weight welcome welcomed well went were 
+werowances westerly western westward what whatever whatsoever wheat whence whenever where whereas 
+whereby wherein whereof whereon whereupon whether which while white whites who whole wholly whom 
+whose why wide widely wider widespread widow width wife wifes wild will willing wills window wing 
+wins winter wisely wish wishing with withall withdrew withheld within without witness wives woman 
+women won wonderfull wonderfully wooden word words wore work worke worked working works worst worth 
+worthy would wound wounded wrecked write writer writers writes writing writings written wrote www 
+xxix xxviii xxx yards year yeare yeares yearly years yeeld yeere yeeres yesterday yet yielded you 
+young younger youngest your zone

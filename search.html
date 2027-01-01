@@ -58,20 +58,51 @@
 
     input.value = query;
 
-    function appendHighlightedText(element, text, query) {
-    	const escapedQuery = query.replace(/[.*+?^${}()[\][\\]/g, "\\$&");
-    	const parts = text.split(new RegExp('(${escaoedQuery})', "gi"));
-    	
-    	for (const part of parts) {
-    		if (part.toLowerCase() === query.toLowerCase()) {
-    			const bold = document.createElement("strong");
-    			bold.textContent = part;
-    			element.append(bold);
-    			} else {
-    			element.append(document.createTextNode(part));
-    		}
-    	
-    	}
+    function escapeRegExp(text) {
+      return String(text).replace(/[*+?^${}()|[\]\\]/g, "\\$&");
+    }
+
+    // Bold every matched word in the text. Uses the words the server reports
+    // (result.highlights), or the query words if the server did not send them.
+    // Only text nodes and <strong> elements are created, never innerHTML.
+    function appendHighlightedText(element, text, words) {
+      text = String(text || "");
+      const seen = {};
+      const list = [];
+      (Array.isArray(words) ? words : []).forEach(function (w) {
+        w = String(w || "").trim();
+        const key = w.toLowerCase();
+        if (w && !seen[key]) {
+          seen[key] = true;
+          list.push(w);
+        }
+      });
+      if (!list.length) {
+        element.append(document.createTextNode(text));
+        return;
+      }
+      // Longest first, so "Ingles's" is preferred over "Ingles" where both match.
+      list.sort(function (a, b) { return b.length - a.length; });
+      const pattern = new RegExp("(" + list.map(escapeRegExp).join("|") + ")", "gi");
+      const parts = text.split(pattern);
+
+      for (let i = 0; i < parts.length; i++) {
+        const part = parts[i];
+        if (!part) continue;
+        // split() with one capturing group puts matches at odd positions.
+        if (i % 2 === 1) {
+          const bold = document.createElement("strong");
+          bold.textContent = part;
+          element.append(bold);
+        } else {
+          element.append(document.createTextNode(part));
+        }
+      }
+    }
+
+    function highlightWordsFor(result) {
+      if (Array.isArray(result.highlights) && result.highlights.length) return result.highlights;
+      return query.split(/\s+/);
     }
 
     async function showResults() {
@@ -106,9 +137,17 @@
 
           link.href = result.url;
           link.textContent = result.title;
-          appendHighlightedText(excerpt, result.excerpt, query);
+          appendHighlightedText(excerpt, result.excerpt, highlightWordsFor(result));
 
           item.append(link, excerpt);
+
+          if (Array.isArray(result.matchedVariants) && result.matchedVariants.length) {
+            const also = document.createElement("p");
+            also.className = "search-also-matched";
+            also.append(document.createTextNode("Also matched: "));
+            appendHighlightedText(also, result.matchedVariants.join(", "), result.matchedVariants);
+            item.append(also);
+          }
           resultsList.append(item);
         }
       } catch (error) {

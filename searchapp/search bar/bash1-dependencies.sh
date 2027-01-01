@@ -1,1 +1,1 @@
-npm install express cheerio
+npm install express cheerio minisearch
