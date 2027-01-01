@@ -113,29 +113,32 @@ Pages skipped: everything in `searchapp`, `node_modules`, `images`, `fonts`,
 
 ## Deploying to the web host
 
-The search app lives in `/home/newrgagy/public_html/searchapp` and is served by
+The search app lives in its cPanel application root, a folder in the home
+directory one level above `public_html` (not inside it, so its files are not
+publicly downloadable), and is served by
 cPanel's **Setup Node.js App** with the application URL `searchapi` and the
 startup file `app.js`.
 
 1. Pull the latest files from the repository.
-2. Upload these files from the `searchapp` folder into `public_html/searchapp`,
-   replacing the old ones:
+2. Upload these files from the `searchapp` folder into the app's application
+   root (shown in Setup Node.js App; outside `public_html`), replacing the old ones:
    - `app.js`
    - `variants.json`
    - `common-words.txt`
    - `double-metaphone.js`
    - `package.json`
+   - `package-lock.json`
 3. Upload `search.html` into `public_html`.
 4. In cPanel, open **Setup Node.js App**, open the search application, and make
    sure **Application startup file** is `app.js` and the Node.js version is 14 or
    newer.
 5. Click **Run NPM Install** in that screen. (Or, in the terminal, enter the
    virtual environment with the command cPanel shows, `cd` to
-   `~/public_html/searchapp`, and run `npm install`.) The older setup script's
+   the application root, and run `npm install`.) The older setup script's
    `npm install express cheerio` is no longer enough, because `minisearch` is
    needed too. `npm install` reads `package.json` and installs all three.
 6. Click **Restart**. From the terminal, the same thing is done by creating the
-   restart file: `mkdir -p ~/public_html/searchapp/tmp && touch ~/public_html/searchapp/tmp/restart.txt`
+   restart file: `mkdir -p <app root>/tmp && touch <app root>/tmp/restart.txt`
 7. Check it: open
    `https://newrivergenealogy.org/searchapi/api/search?q=Ingles%20Mary` and
    `https://newrivergenealogy.org/search.html?q=Pawley`.
