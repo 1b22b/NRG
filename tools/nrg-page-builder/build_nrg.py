@@ -956,7 +956,13 @@ def render_with_shell(note, shell):
     if not _same_body(new_body, content):
         content = new_body.rstrip()
     body = lead + head_part + content + trail
-    return prefix + body + suffix
+    rendered = prefix + body + suffix
+    head = re.search(r"(<head\b[^>]*>)(.*?)(</head\s*>)", rendered, re.S | re.I)
+    if head and not re.search(r"<meta\b[^>]*\bcharset\s*=", head.group(2), re.I):
+        nl = "\r\n" if "\r\n" in rendered else "\n"
+        rendered = (rendered[:head.end(1)] + nl + '\t<meta charset="utf-8">'
+                    + rendered[head.end(1):])
+    return rendered
 
 
 def _html_inline_to_markup(fragment):
