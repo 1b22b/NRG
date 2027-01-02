@@ -1,0 +1,25 @@
+Title: “Internal Relationships of Siouan Languages”
+Year: 1941
+Slug: internal-siouan
+Page Title: Notes from 'Internal Relationships of Siouan Languages'
+Subtitle: by C.F. Voegelin, *American Anthropologist* 43, 2 (Apr.–Jun., 1941), 246–249.
+Description: Voegelin was one of the pioneers of Siouan studies, and here he reinforces some tribal associations.
+---
+Voegelin attributes the classification of Siouan languages and dialects to J. Owen Dorsey in 1883, to which Voegelin adds “three subsequently discovered languages.” [246]
+
+CCV pattern in Iowa-Oto-Missouri dialects corresponds to CVCV pattern in Winnebago. CCV pattern in Dakota and Dhegiha dialects as well.
+
+“In the last decade one of Swanton’s opinions has become crystallized: Tutelo and Catawba do not in any sense belong to the same group.” [246]
+
+“It is now possible to show, on the basis of linguistic evidence, that not only Biloxi and Ofo but also  Tutelo form one group which I propose to call Ohio Valley Siouans. The implication that this group dispersed from the Ohio River Valley (the Tutelo moving east, the Biloxi and Ofo moving south) goes one step beyond Swanton’s inference that the Ofo can be identified with the Mosopelea of the Ohio: it places the Biloxi and Tutelo in the Ohio Valley at the time when the Ofo were known as the Mosopelea, or just prior to that time.” [247]
+
+“In some respects Biloxi, Ofo, and Tutelo are as closely related within the Ohio Valley group as are Crow and Hidatsa in another group to which we now turn. With Lowie’s sketch of Crow and with recently collected notes from Hidatsa before us, it is possible to give the linguistic basis for the common impression that Crow and Hidatsa constitute one distinctive group. In lieu of any special term for this group Missouri River Siouan is suggested thus following by implication the generally accepted interpretation that the Crow split off from the parent Crow-Hidatsa language at some point along the Upper Missouri.” [248–249]
+
+Voegelin’s groupings of Siouan languages and their likely geographic origin:
+
+Eastern Siouan languages: Catawba.
+Ohio Valley Siouan: Ofo, Biloxi, Tutelo.
+Missouri River: Hidatsa, Crow.
+Mississippi Valley: Iowa-Oto-Missouri; Winnebago; Dhegiha [?], Mandan [?], Dakota [?].
+
+[Finished.]

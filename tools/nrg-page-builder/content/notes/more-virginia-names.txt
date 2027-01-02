@@ -1,0 +1,23 @@
+Title: “Some More about Virginia Names”
+Year: 1905
+Slug: more-virginia-names
+Page Title: Notes from 'Some More about Virginia Names'
+Subtitle: by William Wallace Tooker, *American Anthropologist* 7, 3 (1905), 524.
+Description: Brief remarks from William Wallace Tooker about the Algonquian stems "wewo-" or "wero-" as indicating wisdom.
+---
+William R. Gerard apparently rejected linguistic comparisons between Powhatan dialects and Natick. It seems by Tooker’s analysis that Gerard was a poor linguist in general, essentially inventing meanings after his own fancy with no discernible system or method.
+
+Tooker compares the title werowance to apparent analogues in other Algonquian tongues:
+
+Narraganset: *wauóntakick*: ‘wise men’; ‘counsellors.’
+
+Delaware (Lenape): *wewôátank*: ‘the learned’; ‘the wise.’
+Delaware (Lenape): *wewôánsu*: ‘he is wise.’
+
+The word recorded by the earliest English colonists, werówance or werówanse, in its various spellings, may thus have been a third person verb form that natives repeated while referring to a member of the *wewôátank* (the Delaware noun form).
+
+[“*Comaco* appears in several Powhatan names, and is the cognate of the Natick *komuk* = Narr. *commock*, ‘a house,’ ‘a place enclosed.’”] [525]
+
+[Compare to prehistoric reconstructions of “man” in Indo-European languages, ancestral to words such as *vir* in Latin (the ‘v’ pronounced like a ‘w’ from modern English, and the ‘i’ pronounced as ‘ee’ in modern English word *meet*), and *werewolf* in English, literally meaning “man-wolf.”]
+
+[Finished.]
